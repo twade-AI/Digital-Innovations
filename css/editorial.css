@@ -1,6 +1,12 @@
 /* AI and Digital Innovation: editorial direction. Card hover adapted from
    SteveBloX / Uiverse.io (MIT); see THIRD_PARTY_NOTICES.txt. */
 html { font-size:16px; }
+/* Keep the lesson itself available when long headings wrap at enlarged text sizes. */
+.modal.is-fullscreen .modal-header > div:first-child { min-width:0; max-height:20vh; max-height:20dvh; overflow:auto; overflow-wrap:anywhere; }
+.modal.is-fullscreen .lv-header { max-height:25vh; max-height:25dvh; overflow:auto; overflow-wrap:anywhere; }
+.modal.is-fullscreen.di-reading .di-slide-canvas { overflow-wrap:anywhere; }
+.modal.is-fullscreen.di-reading .di-slide-canvas fieldset { min-width:0; }
+.modal.is-fullscreen.di-reading .di-slide-canvas button { white-space:normal; max-width:100%; }
 :root { --radius:8px; --radius-sm:5px; --font-display:var(--font); }
 :root:not([data-contrast="high"]) { --bg:#161b20; --bg-card:#20272d; --bg-card-hover:#29333a; --text:#f4f0e7; --text-muted:#c0c6c8; --text-dim:#adb8bc; --border:#465158; --link:#f28eaf; }
 :root[data-theme="light"]:not([data-contrast="high"]) { --bg:#f6f3eb; --bg-card:#fffdf7; --bg-card-hover:#eee9dd; --text:#202b30; --text-muted:#4e5e63; --text-dim:#59686b; --border:#c7cbc4; --link:#8a163d; }
