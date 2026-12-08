@@ -170,7 +170,7 @@
       }
       if (!pname) return;
       var data = {
-        v: 1, type: 'di-removes-portfolio', name: pname, exported: new Date().toISOString(),
+        v: 1, type: 'di-removes-portfolio', name: pname, exported: new Date().toISOString(), lessons: items, taskVersion: 'earlier-seven-unit-course',
         evidence: Object.fromEntries(GCSE_UNITS.flatMap(function(u){return u.lessons;}).map(function(l){return [l.id,DI_EVIDENCE.read(l.id)];}).filter(function(e){return e[1].updatedAt;})),
         tasks: PF_TASKS.map(function (t) {
           return {
@@ -181,6 +181,7 @@
         })
       };
       if (track === 'aep') data = {v:1,type:'di-aep-portfolio',name:pname,exported:new Date().toISOString(),lessons:items,evidence:Object.fromEntries(UNITS.flatMap(function(u){return u.lessons;}).map(function(l){return [l.id,DI_EVIDENCE.read(AEP_SHARED_LESSONS[l.id]||l.id)];}).filter(function(e){return e[1].updatedAt;})),earlierEvidence:Object.fromEntries(Object.keys(AEP_SHARED_LESSONS).map(function(id){return [id,DI_EVIDENCE.read(id)];}).filter(function(e){return e[1].updatedAt;}))};
+      if(track==='fluency')data={v:1,type:'di-passport-portfolio',name:pname,exported:new Date().toISOString(),lessons:items,evidence:Object.fromEntries(PASSPORT_TRACK.map(function(l){return [l.id,DI_EVIDENCE.read(l.id)];}).filter(function(e){return e[1].updatedAt;}))};
       var blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
       var a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
@@ -193,6 +194,8 @@
 
     // Gather lessons & notes for the chosen track.
     var items = [];
+    var orderedLessons=track==='removes'?GCSE_UNITS.flatMap(function(u){return u.lessons;}):track==='fluency'?PASSPORT_TRACK:UNITS.flatMap(function(u){return u.lessons;});
+    var displayNumbers={};orderedLessons.forEach(function(l,i){displayNumbers[l.id]=i+1;});
     if (track === 'removes' && window.GCSE_UNITS) {
       var doneIds = {};
       try { (JSON.parse(localStorage.getItem('di_gcse_v1')) || []).forEach(function (id) { doneIds[id] = true; }); } catch (e) {}
@@ -245,6 +248,7 @@
       });
     }
 
+    items.forEach(function(item){item.lessonNumber=displayNumbers[item.lessonId];});
     var content = document.getElementById('pfContent');
     if (!items.length) {
       content.innerHTML = '<div class="pf-empty"><h2 style="margin:0 0 10px;font-weight:700;color:var(--text)">No portfolio entries yet.</h2><p style="margin:0;font-size:.9rem">Complete a few lessons — or jot something in the Notes box inside any slide — and it\'ll appear here.</p><div class="pf-empty-actions" style="margin-top:14px"><a class="btn btn-primary btn-sm" href="' + (track === 'aep' ? 'index.html' : track === 'fluency' ? 'fluency.html' : 'removes.html') + '">Go to lessons</a></div></div>';
@@ -262,14 +266,14 @@
 
     var html = '';
 
-    // Self-assessed performance-task progress (Removes only — 7 unit tasks)
+    // Preserve self-ratings from the earlier seven-unit course, clearly labelled.
     if (track === 'removes') {
       var lc = { Developing: 0, Secure: 0, Exceptional: 0 }, marked = 0, TOTAL_TASKS = 7;
-      items.forEach(function (it) { if (it.assessLevel && lc.hasOwnProperty(it.assessLevel)) { lc[it.assessLevel]++; marked++; } });
-      html += '<div class="pf-progress">' +
-                '<div class="pf-progress-head">📋 Performance-task progress</div>' +
+      PF_TASKS.forEach(function(t){var level=localStorage.getItem('di_gcse_assess_level_'+t.l);if(level&&lc.hasOwnProperty(level)){lc[level]++;marked++;}});
+      if(marked)html += '<div class="pf-progress">' +
+                '<div class="pf-progress-head">Earlier performance-task records</div>' +
                 '<div class="pf-progress-bar"><div class="pf-progress-fill" style="width:' + Math.round(marked / TOTAL_TASKS * 100) + '%"></div></div>' +
-                '<div class="pf-progress-meta">' + marked + ' of ' + TOTAL_TASKS + ' performance tasks self-assessed</div>' +
+                '<div class="pf-progress-meta">' + marked + ' of ' + TOTAL_TASKS + ' earlier tasks self-assessed · retained from the previous course</div>' +
                 (marked ? '<div class="pf-progress-chips">' +
                   '<span class="pf-lvl pf-lvl-dev">Developing · ' + lc.Developing + '</span>' +
                   '<span class="pf-lvl pf-lvl-sec">Secure · ' + lc.Secure + '</span>' +
@@ -289,7 +293,7 @@
                   (e.done ? '<div class="pf-label">Completed' + (e.completedAt ? ' · ' + e.completedAt : '') + '</div>' : '') +
                   '<div class="pf-lesson-title">' +
                     '<div class="pf-l-name">' + esc(e.title) + '</div>' +
-                    (e.lessonId ? '<div class="pf-l-meta">Lesson #' + esc(String(e.lessonId)) + '</div>' : '') +
+                    (e.lessonNumber ? '<div class="pf-l-meta">Lesson ' + esc(String(e.lessonNumber)) + '</div>' : '') +
                   '</div>';
         if (e.evidence) html += '<div class="pf-assess"><strong>Evidence of learning</strong><br>'+esc(e.evidence)+'</div>';
         if (e.reflections) html += '<div class="pf-note"><strong>Reflections</strong><br>'+esc(e.reflections)+'</div>';

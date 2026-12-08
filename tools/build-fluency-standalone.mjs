@@ -125,7 +125,7 @@ html = replaceOnce(html,
 
 // Scope panel: the Removes CTA only works on the full site
 html = replaceOnce(html,
-  '        <a class="fl-scope-cta" href="removes.html">Browse all 40 Removes lessons →</a>\n', '', 'course CTA');
+  '        <a class="fl-scope-cta" href="removes.html">Browse all 30 Removes lessons →</a>\n', '', 'course CTA');
 
 // Offline banner copy: there is no service worker here, but the page is
 // fully self-contained, so the honest claim is simpler
