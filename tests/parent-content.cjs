@@ -5,7 +5,7 @@ for(const file of ['data','slides-gcse','aep-curriculum','passport-data'])run(fi
 const pupilBefore=JSON.stringify({removes:c.GCSE_UNITS,slides:c.SLIDES_GCSE,passport:c.PASSPORT_TRACK,aep:vm.runInContext('UNITS',c)});
 for(const file of ['parent-foundations','parent-practicals','parent-decisions','parent-curriculum'])run(file);
 assert.equal(JSON.stringify({removes:c.GCSE_UNITS,slides:c.SLIDES_GCSE,passport:c.PASSPORT_TRACK,aep:vm.runInContext('UNITS',c)}),pupilBefore,'Parent assembly must not alter pupil lessons');
-assert.equal(c.GCSE_UNITS.flatMap(u=>u.lessons).length,40);assert.equal(c.PASSPORT_TRACK.length,20);assert.equal(vm.runInContext('UNITS.flatMap(u=>u.lessons).length',c),59);
+assert.equal(c.GCSE_UNITS.flatMap(u=>u.lessons).length,30);assert.equal(c.PASSPORT_TRACK.length,20);assert.equal(vm.runInContext('UNITS.flatMap(u=>u.lessons).length',c),56);
 const lessons=c.PARENT_UNITS.flatMap(u=>u.lessons),ids=Array.from(lessons,l=>l.id);
 assert.deepEqual(ids,Array.from({length:15},(_,i)=>301+i));
 let slides=0,quizzes=0,activities=0,interactions=0,labs=0;
@@ -30,4 +30,4 @@ for(const l of c.PARENT_LESSONS){
 c.localStorage={getItem(){return null;}};
 run('course-catalog');assert.equal(c.DI_COURSES.parents.lessons.length,15);assert.equal(c.DI_COURSES.parents.key,'di_parent_v1');
 run('work-backup');assert(c.DI_BACKUP.allowed('di_parent_v1'));assert(c.DI_BACKUP.allowed('di_parent_completed_at'));assert(c.DI_BACKUP.allowed('di_evidence_v1_301'));assert(!c.DI_BACKUP.allowed('sb-token'));
-console.log(JSON.stringify({parentLessons:15,renderedSlides:slides,teachingSlides:slides-15,quizzes,activities,interactions,interactiveLabs:labs,estimatedMinutes:c.PARENT_LESSONS.reduce((total,l)=>total+l.minutes,0),completionQuestions:45,pupilCountsPreserved:[40,20,59],videoDependencies:0,isolatedIds:true}));
+console.log(JSON.stringify({parentLessons:15,renderedSlides:slides,teachingSlides:slides-15,quizzes,activities,interactions,interactiveLabs:labs,estimatedMinutes:c.PARENT_LESSONS.reduce((total,l)=>total+l.minutes,0),completionQuestions:45,pupilCountsPreserved:[30,20,56],videoDependencies:0,isolatedIds:true}));

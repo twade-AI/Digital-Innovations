@@ -96,7 +96,7 @@
     document.body.setAttribute('data-track', track);
 
     var trackMeta = {
-      removes: { label: 'Removes Course (Year 9)', count: '40 lessons · 7 units', description: 'Aligned to the OECD/EU AI Literacy Framework — Engage, Create, Manage & Shape AI' },
+      removes: { label: 'Removes Course (Year 9)', count: certId.indexOf('DI-REMOVES30-')===0 ? '30 lessons · 6 units' : '40 lessons · 7 units (earlier course)', description: 'Aligned to the OECD/EU AI Literacy Framework — Engage, Create, Manage & Shape AI' },
       fluency: { label: 'AI Digital Passport', count: certId.indexOf('DI-FL20-')===0 ? '20 Removes lessons' : '24 lessons (legacy Passport)', description: 'Self-directed AI literacy pathway · Engage, Create, Manage & Shape AI' }
     }[track];
 

@@ -332,6 +332,7 @@
   <script src="js/site-experience.js"></script>
 </head>
 <body data-track="fluency">
+  <p class="journey-migration"><a href="growth.html">My learning review: starting snapshot, fresh challenges and teacher review →</a></p>
   <div id="offlineBanner" class="offline-banner" style="display:none" role="status" aria-live="polite">
     You are offline — all 20 lessons are available from cache
   </div>
@@ -513,6 +514,8 @@
   <script src="js/teaching-notes.js"></script>
   <script src="js/teaching-guidance.js"></script>
   <script src="js/removes-practice.js"></script>
+  <script src="js/inquiry-content.js"></script>
+  <script src="js/inquiry.js"></script>
   <script src="js/removes-journey.js"></script>
   <script>
   /* ── AI Digital Passport — standalone app ── */
@@ -965,7 +968,7 @@
 
     if (slide.journey && window.DI_JOURNEY) {
       DI_JOURNEY.remember(flCurrentLessonId,slide);
-      DI_JOURNEY.bind(area,flCurrentLessonId,slide,slides,{next:'nextBtn',dots:'lvDots'});
+      DI_JOURNEY.bind(area,flCurrentLessonId,slide,slides,{next:'nextBtn',dots:'lvDots',render:flRenderSlide});
       return;
     }
 

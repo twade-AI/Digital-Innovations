@@ -6,6 +6,7 @@ on:
       - 'tests/**'
       - 'fluency.html'
       - 'removes.html'
+      - 'growth.html'
       - 'css/**'
       - 'tools/build-fluency-standalone.mjs'
       - 'export/ai-fluency-track.html'

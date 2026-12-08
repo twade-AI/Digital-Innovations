@@ -1,6 +1,6 @@
 # AI and Digital Innovation
 
-Four Haileybury AI courses for pupils, parents and carers: Removes (40 lessons), AEP (59 lessons), AI Digital Passport (20 lessons selected entirely from Removes) and AI at Home (15 parent lessons). The Climate Innovation and Digital Productivity projects remain additional pathways.
+Four Haileybury AI courses for pupils, parents and carers: Removes (30 lessons), AEP (56 lessons), AI Digital Passport (20 lessons selected entirely from Removes) and AI at Home (15 parent lessons). The Climate Innovation and Digital Productivity projects remain additional pathways.
 
 [AI at Home: A Parent’s Guide](parents.html) adds a separate 15-lesson parent pathway, with four Gemini/Gemini Notebook workshops, complete written teaching and supplied-example alternatives. No video is required. Haileybury’s approach follows the **November 2026 Parent Guide**, including the three assessment levels; the older policy draft is not the parent-course authority. Current task instructions and qualification requirements take precedence.
 
@@ -16,10 +16,11 @@ The personalised Haileybury certificate uses `js/parent-certificate.js`, origina
 
 Run `node tests/parent-content.cjs`, `node tests/parent-browser.cjs` and `node tests/parent-certificate.cjs` after serving the site locally. Browser settings are described below; `AXE_PATH` enables automated accessibility checks. Regenerate the catalog with `node tools/build-course-catalog.cjs` and the standalone Passport with `node tools/build-fluency-standalone.mjs` after shared-asset edits. [Full review and improvements](review/parent-course-review.html), [additional sources](review/parent-content-sources.html) and [optional future recording suggestions](review/parent-recording-plan.html) are separate from the learner journey. Timings are estimates; actual signed-in Google account routes and parent usability still need a human pilot before claims about learning effectiveness.
 
-- [AEP content and fullscreen refresh](review/aep-refresh.html) — 59 lessons, current reference material, creative evidence and an AEP portfolio.
+- [Earlier AEP content and fullscreen refresh](review/aep-refresh.html) — archived review of the previous 59-slot sequence.
 - [Creative evidence, Passport selection and current design](review/evidence-and-design.html)
 - [Course review and improvement priorities](review/course-review.html)
-- [Removes consolidation](review/removes-consolidation.html) — the newer teaching replaces 19 existing lesson slots; Removes stays at 40 and Passport at 20.
+- [Current Removes curriculum and learning review](review/removes-independent-learning.md) — 30 investigations, a shared 20-lesson Passport and teacher review records.
+- [Earlier Removes consolidation](review/removes-consolidation.html) — archived review of the previous 40-lesson sequence.
 - [Project pathways](revised.html) — the existing eight-session Climate Innovation and six-session Digital Literacy projects, separate from Removes.
 - [Drive reconciliation](review/drive-reconciliation.html)
 - [Three design trials](design-trials.html)
@@ -49,3 +50,5 @@ Shared display/navigation lives in `js/site-experience.js` and `css/experience.c
 Follow-up checks: `node tests/learning-quality.cjs` and `node tests/experience-browser.cjs` (same browser settings). Run the existing curriculum and AEP/Removes browser suites after changing shared content. Accessibility receipts record the tested routes and incomplete manual checks; use [the pupil-trial guide](review/pupil-trial.html) before making outcome or conformance claims. News freshness is recorded in `AI_NEWS_STATUS`; a local fetch pass is not proof of scheduled publication.
 
 Teaching clarity: [review and example](review/teaching-clarity.html). `js/teaching-notes.js` contains 94 authored purposes, core explanations and examples. `js/teaching-guidance.js` expands the existing decks without changing slide indices or storage revisions, clarifies selected task dependencies and supplies compact per-slide guidance. Load it after evidence data and before player initialisation. Rebuild the standalone Passport after edits. Checks: `node tests/teaching-guidance.cjs` and `node tests/teaching-browser.cjs` (same browser settings; optional `AXE_PATH` enables axe checks). Keep essential task/source material when revising instructions.
+
+The current [30-lesson curriculum and learning review](review/removes-independent-learning.md) combines overlapping material, adds investigations and annotated examples, and preserves first and revised reasoning. Open `growth.html` for fresh checks and a teacher moderation pack. Earlier review documents describe earlier course versions.

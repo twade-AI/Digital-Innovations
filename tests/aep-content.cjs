@@ -2,8 +2,8 @@ const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/st
 const c={};c.window=c;vm.createContext(c);
 for(const f of ['data','slides-gcse','aep-curriculum','slides-u1u2','slides-u3u4','slides-u5u6','slides-critical','slides-advanced','slides-companions','quiz-bank','visuals','labs','learning-updates','shared-content-review','studio-visuals','aep-enrichment','evidence-tasks','learning-evidence'])vm.runInContext(fs.readFileSync('js/'+f+'.js','utf8'),c);
 const units=vm.runInContext('UNITS',c),ids=units.flatMap(u=>u.lessons.map(l=>l.id)),all=Object.assign({},c.SLIDES_U1U2,c.SLIDES_U3U4,c.SLIDES_U5U6,c.SLIDES_CRITICAL,c.SLIDES_ADVANCED,c.SLIDES_COMPANIONS);
-assert.equal(units.length,6);assert.equal(ids.length,59);assert.equal(new Set(ids).size,59);
-assert.deepEqual(Array.from(ids).sort((a,b)=>a-b),Array.from({length:59},(_,i)=>i+1));
+assert.equal(units.length,6);assert.equal(ids.length,56);assert.equal(new Set(ids).size,56);
+assert.deepEqual(Array.from(ids).sort((a,b)=>a-b),Array.from({length:59},(_,i)=>i+1).filter(id=>![2,12,45].includes(id)));
 // These positions predate the refresh. Notes and reflections use lesson ID + slide index.
 const baseline=JSON.parse(fs.readFileSync('tests/fixtures/aep-slide-positions.json','utf8'));
 let slides=0,labs=0,quizzes=0;

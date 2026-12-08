@@ -7,243 +7,183 @@ var DI_COURSES = {
     "lessons": [
       {
         "id": 101,
-        "title": "What is AI?",
+        "title": "What can AI actually do?",
         "desc": "Before opening a chatbot, list three digital services you used today. What decision did each make or help you make?",
-        "unit": "Unit 1: Understanding AI"
+        "unit": "Unit 1: Understand and question AI"
       },
       {
         "id": 102,
         "title": "How Chatbots Work: Prediction and Evidence",
         "desc": "Investigate how context changes a prediction, then audit claims against fictional Orbitball rules.",
-        "unit": "Unit 1: Understanding AI"
-      },
-      {
-        "id": 103,
-        "title": "Types of AI",
-        "desc": "Compare a spam filter, a music recommendation and an image generator. Classify the function before discussing whether a system is “intelligent”.",
-        "unit": "Unit 1: Understanding AI"
+        "unit": "Unit 1: Understand and question AI"
       },
       {
         "id": 104,
-        "title": "Why am I seeing this?",
+        "title": "Who chooses what you see?",
         "desc": "Alex watches out of curiosity. The app starts showing more snake videos. What can it observe? What is it trying to predict? What might count as success?",
-        "unit": "Unit 1: Understanding AI"
+        "unit": "Unit 1: Understand and question AI"
       },
       {
         "id": 135,
         "title": "How we talk about AI",
         "desc": "Investigate friendly language, trust and permission before an AI assistant acts.",
-        "unit": "Unit 1: Understanding AI"
-      },
-      {
-        "id": 105,
-        "title": "Can AI think?",
-        "desc": "A chatbot gives an original-looking answer and says it understands you. Decide what this establishes before deciding whether it can think.",
-        "unit": "Unit 1: Understanding AI"
-      },
-      {
-        "id": 106,
-        "title": "AI as your study partner",
-        "desc": "A fictional sports club needs 1.4 litres of juice and water in the ratio 2:5. Try the problem before asking for help.",
-        "unit": "Unit 2: AI for Study & Revision"
-      },
-      {
-        "id": 107,
-        "title": "Better questions, better answers",
-        "desc": "Design a five-minute game for six pupils with no equipment and no elimination. All six must stay involved.",
-        "unit": "Unit 2: AI for Study & Revision"
-      },
-      {
-        "id": 108,
-        "title": "Using AI to summarise",
-        "desc": "Can an attractive summary hide the most important limitation? Read the cool-roof source before generating anything.",
-        "unit": "Unit 2: AI for Study & Revision"
-      },
-      {
-        "id": 109,
-        "title": "Quizzing yourself with AI",
-        "desc": "You scored 10/10. Can you explain an answer? Build, test and improve a quiz that makes you think.",
-        "unit": "Unit 2: AI for Study & Revision"
-      },
-      {
-        "id": 110,
-        "title": "Better answers with AI feedback",
-        "desc": "Would you trust a robot headteacher? Use questions and feedback to test your reasoning, then make your own verdict.",
-        "unit": "Unit 2: AI for Study & Revision"
-      },
-      {
-        "id": 111,
-        "title": "Avoiding the traps",
-        "desc": "An AI recommends immediately replacing every school roof. It claims cool roofs generate electricity and guarantee a 30% saving. Check both claims.",
-        "unit": "Unit 2: AI for Study & Revision"
-      },
-      {
-        "id": 112,
-        "title": "Your revision toolkit",
-        "desc": "Build a small kit you will actually test. Choose a current topic with a short approved source, or use the memory-lab card.",
-        "unit": "Unit 2: AI for Study & Revision"
-      },
-      {
-        "id": 113,
-        "title": "Prompting for a Real Audience",
-        "desc": "Write and test a useful brief using a fictional club email.",
-        "unit": "Unit 3: Practical AI Skills"
-      },
-      {
-        "id": 114,
-        "title": "Evaluating AI Output: Data and Charts",
-        "desc": "Check a claim, calculate the numbers and repair a misleading chart.",
-        "unit": "Unit 3: Practical AI Skills"
-      },
-      {
-        "id": 115,
-        "title": "AI and Creativity: Design to a Brief",
-        "desc": "Make a poster or storyboard, test its clarity and explain your creative choices.",
-        "unit": "Unit 3: Practical AI Skills"
-      },
-      {
-        "id": 116,
-        "title": "Digital Organisation and Useful Automation",
-        "desc": "Build a findable, checkable workflow with files, inbox rules and human decisions.",
-        "unit": "Unit 3: Practical AI Skills"
+        "unit": "Unit 1: Understand and question AI"
       },
       {
         "id": 136,
         "title": "Should I Even Use AI Here?",
         "desc": "The rarest AI skill: knowing when NOT to use it. Automate, augment or avoid.",
-        "unit": "Unit 3: Practical AI Skills"
+        "unit": "Unit 1: Understand and question AI"
       },
       {
-        "id": 117,
-        "title": "Working with AI Tools: Sources and Citations",
-        "desc": "Build a source-based notebook and test what its answers can actually support.",
-        "unit": "Unit 3: Practical AI Skills"
+        "id": 106,
+        "title": "AI as your study partner",
+        "desc": "A fictional sports club needs 1.4 litres of juice and water in the ratio 2:5. Try the problem before asking for help.",
+        "unit": "Unit 2: Learn with AI"
       },
       {
-        "id": 118,
-        "title": "Prompt Engineering Challenge",
-        "desc": "Build a tiny checklist assistant, test an awkward input and present the evidence.",
-        "unit": "Unit 3: Practical AI Skills"
+        "id": 107,
+        "title": "Give AI a brief worth testing",
+        "desc": "Design a five-minute game for six pupils with no equipment and no elimination. All six must stay involved.",
+        "unit": "Unit 2: Learn with AI"
+      },
+      {
+        "id": 108,
+        "title": "Notebook: summarise, question and verify",
+        "desc": "Can an attractive summary hide the most important limitation? Read the cool-roof source before generating anything.",
+        "unit": "Unit 2: Learn with AI"
+      },
+      {
+        "id": 109,
+        "title": "Build revision that makes you think",
+        "desc": "You scored 10/10. Can you explain an answer? Build, test and improve a quiz that makes you think.",
+        "unit": "Unit 2: Learn with AI"
+      },
+      {
+        "id": 110,
+        "title": "Better answers with AI feedback",
+        "desc": "Would you trust a robot headteacher? Use questions and feedback to test your reasoning, then make your own verdict.",
+        "unit": "Unit 2: Learn with AI"
+      },
+      {
+        "id": 114,
+        "title": "Evaluating AI Output: Data and Charts",
+        "desc": "Check a claim, calculate the numbers and repair a misleading chart.",
+        "unit": "Unit 3: Create, test and improve"
+      },
+      {
+        "id": 115,
+        "title": "AI and Creativity: Design to a Brief",
+        "desc": "Make a poster or storyboard, test its clarity and explain your creative choices.",
+        "unit": "Unit 3: Create, test and improve"
+      },
+      {
+        "id": 116,
+        "title": "Digital Organisation and Useful Automation",
+        "desc": "Build a findable, checkable workflow with files, inbox rules and human decisions.",
+        "unit": "Unit 3: Create, test and improve"
       },
       {
         "id": 134,
         "title": "AI Agents — When AI Does the Doing",
         "desc": "The biggest shift in AI since ChatGPT: systems that don't just answer — they act.",
-        "unit": "Unit 3: Practical AI Skills"
+        "unit": "Unit 3: Create, test and improve"
+      },
+      {
+        "id": 139,
+        "title": "Build and test a useful assistant",
+        "desc": "Define success, test for fairness, and see how the data decides the behaviour.",
+        "unit": "Unit 3: Create, test and improve"
       },
       {
         "id": 119,
         "title": "Deepfakes & Synthetic Media",
         "desc": "What deepfakes are, how they're made and why they matter.",
-        "unit": "Unit 4: AI, Truth & Media"
-      },
-      {
-        "id": 120,
-        "title": "Can You Trust This Content?",
-        "desc": "Check evidence and provenance without guessing authorship from style.",
-        "unit": "Unit 4: AI, Truth & Media"
+        "unit": "Unit 4: Investigate evidence"
       },
       {
         "id": 121,
         "title": "Misinformation & AI",
         "desc": "Why false things spread faster — and how AI is making it worse.",
-        "unit": "Unit 4: AI, Truth & Media"
+        "unit": "Unit 4: Investigate evidence"
       },
       {
         "id": 122,
-        "title": "Fact-Checking in the AI Age",
+        "title": "Investigate a claim before you share it",
         "desc": "Your 4-step verification toolkit for any claim.",
-        "unit": "Unit 4: AI, Truth & Media"
-      },
-      {
-        "id": 123,
-        "title": "Filter Bubbles & Algorithms",
-        "desc": "The hidden curator shaping everything you see online.",
-        "unit": "Unit 4: AI, Truth & Media"
-      },
-      {
-        "id": 124,
-        "title": "Who Benefits from AI?",
-        "desc": "Access, wealth and the growing digital divide.",
-        "unit": "Unit 5: AI, Society & Ethics"
-      },
-      {
-        "id": 125,
-        "title": "Bias In, Bias Out",
-        "desc": "How AI inherits human prejudice — and the real-world consequences.",
-        "unit": "Unit 5: AI, Society & Ethics"
-      },
-      {
-        "id": 137,
-        "title": "The Environmental Cost of AI",
-        "desc": "The energy, water and minerals behind every prompt — and the habit of asking for a greener alternative.",
-        "unit": "Unit 5: AI, Society & Ethics"
-      },
-      {
-        "id": 126,
-        "title": "Jobs & Automation",
-        "desc": "What's changing, what isn't, and what that means for your future.",
-        "unit": "Unit 5: AI, Society & Ethics"
+        "unit": "Unit 4: Investigate evidence"
       },
       {
         "id": 127,
         "title": "AI & Privacy",
         "desc": "What your apps know about you — and why it matters.",
-        "unit": "Unit 5: AI, Society & Ethics"
-      },
-      {
-        "id": 128,
-        "title": "Regulation & Control",
-        "desc": "Who makes the rules for AI — governments, companies, or nobody?",
-        "unit": "Unit 5: AI, Society & Ethics"
-      },
-      {
-        "id": 129,
-        "title": "AI Ethics in Action",
-        "desc": "Real dilemmas with no easy right answer.",
-        "unit": "Unit 5: AI, Society & Ethics"
+        "unit": "Unit 4: Investigate evidence"
       },
       {
         "id": 138,
         "title": "Looking Inside the Black Box",
         "desc": "Read a model card and judge an AI system without writing a line of code.",
-        "unit": "Unit 6: Shaping AI — From User to Builder"
+        "unit": "Unit 4: Investigate evidence"
       },
       {
-        "id": 139,
-        "title": "Does It Actually Work?",
-        "desc": "Define success, test for fairness, and see how the data decides the behaviour.",
-        "unit": "Unit 6: Shaping AI — From User to Builder"
+        "id": 124,
+        "title": "Who Benefits from AI?",
+        "desc": "Access, wealth and the growing digital divide.",
+        "unit": "Unit 5: Make responsible decisions"
       },
       {
-        "id": 140,
-        "title": "Redesigning AI for Everyone",
-        "desc": "Propose real improvements that make AI fairer and more useful — you finish as a shaper, not just a user.",
-        "unit": "Unit 6: Shaping AI — From User to Builder"
+        "id": 125,
+        "title": "Bias In, Bias Out",
+        "desc": "How AI inherits human prejudice — and the real-world consequences.",
+        "unit": "Unit 5: Make responsible decisions"
+      },
+      {
+        "id": 137,
+        "title": "The Environmental Cost of AI",
+        "desc": "The energy, water and minerals behind every prompt — and the habit of asking for a greener alternative.",
+        "unit": "Unit 5: Make responsible decisions"
+      },
+      {
+        "id": 128,
+        "title": "Regulation & Control",
+        "desc": "Who makes the rules for AI — governments, companies, or nobody?",
+        "unit": "Unit 5: Make responsible decisions"
+      },
+      {
+        "id": 129,
+        "title": "AI Ethics in Action",
+        "desc": "Real dilemmas with no easy right answer.",
+        "unit": "Unit 5: Make responsible decisions"
+      },
+      {
+        "id": 126,
+        "title": "Work, skills and your next move",
+        "desc": "What's changing, what isn't, and what that means for your future.",
+        "unit": "Unit 6: Shape your digital future"
       },
       {
         "id": 130,
         "title": "Algorithms & Your Mental Health",
         "desc": "How recommendation systems affect mood, self-image and what you believe.",
-        "unit": "Unit 7: AI, Wellbeing & Your Future"
+        "unit": "Unit 6: Shape your digital future"
       },
       {
         "id": 131,
         "title": "AI Relationships",
         "desc": "Chatbots as friends and companions — what's the risk?",
-        "unit": "Unit 7: AI, Wellbeing & Your Future"
+        "unit": "Unit 6: Shape your digital future"
       },
       {
-        "id": 132,
-        "title": "Careers in an AI World",
-        "desc": "The skills that matter most when AI can do so much.",
-        "unit": "Unit 7: AI, Wellbeing & Your Future"
+        "id": 140,
+        "title": "Redesigning AI for Everyone",
+        "desc": "Propose real improvements that make AI fairer and more useful — you finish as a shaper, not just a user.",
+        "unit": "Unit 6: Shape your digital future"
       },
       {
         "id": 133,
         "title": "You & AI",
         "desc": "Write your personal AI manifesto and decide how you want to engage.",
-        "unit": "Unit 7: AI, Wellbeing & Your Future"
+        "unit": "Unit 6: Shape your digital future"
       }
     ]
   },
@@ -254,7 +194,7 @@ var DI_COURSES = {
     "lessons": [
       {
         "id": 101,
-        "title": "What is AI?",
+        "title": "What can AI actually do?",
         "desc": "Before opening a chatbot, list three digital services you used today. What decision did each make or help you make?",
         "unit": ""
       },
@@ -266,7 +206,7 @@ var DI_COURSES = {
       },
       {
         "id": 104,
-        "title": "Why am I seeing this?",
+        "title": "Who chooses what you see?",
         "desc": "Alex watches out of curiosity. The app starts showing more snake videos. What can it observe? What is it trying to predict? What might count as success?",
         "unit": ""
       },
@@ -277,6 +217,12 @@ var DI_COURSES = {
         "unit": ""
       },
       {
+        "id": 136,
+        "title": "Should I Even Use AI Here?",
+        "desc": "The rarest AI skill: knowing when NOT to use it. Automate, augment or avoid.",
+        "unit": ""
+      },
+      {
         "id": 106,
         "title": "AI as your study partner",
         "desc": "A fictional sports club needs 1.4 litres of juice and water in the ratio 2:5. Try the problem before asking for help.",
@@ -284,26 +230,26 @@ var DI_COURSES = {
       },
       {
         "id": 107,
-        "title": "Better questions, better answers",
+        "title": "Give AI a brief worth testing",
         "desc": "Design a five-minute game for six pupils with no equipment and no elimination. All six must stay involved.",
         "unit": ""
       },
       {
         "id": 108,
-        "title": "Using AI to summarise",
+        "title": "Notebook: summarise, question and verify",
         "desc": "Can an attractive summary hide the most important limitation? Read the cool-roof source before generating anything.",
         "unit": ""
       },
       {
         "id": 109,
-        "title": "Quizzing yourself with AI",
+        "title": "Build revision that makes you think",
         "desc": "You scored 10/10. Can you explain an answer? Build, test and improve a quiz that makes you think.",
         "unit": ""
       },
       {
-        "id": 111,
-        "title": "Avoiding the traps",
-        "desc": "An AI recommends immediately replacing every school roof. It claims cool roofs generate electricity and guarantee a 30% saving. Check both claims.",
+        "id": 110,
+        "title": "Better answers with AI feedback",
+        "desc": "Would you trust a robot headteacher? Use questions and feedback to test your reasoning, then make your own verdict.",
         "unit": ""
       },
       {
@@ -319,12 +265,6 @@ var DI_COURSES = {
         "unit": ""
       },
       {
-        "id": 136,
-        "title": "Should I Even Use AI Here?",
-        "desc": "The rarest AI skill: knowing when NOT to use it. Automate, augment or avoid.",
-        "unit": ""
-      },
-      {
         "id": 119,
         "title": "Deepfakes & Synthetic Media",
         "desc": "What deepfakes are, how they're made and why they matter.",
@@ -332,20 +272,20 @@ var DI_COURSES = {
       },
       {
         "id": 122,
-        "title": "Fact-Checking in the AI Age",
+        "title": "Investigate a claim before you share it",
         "desc": "Your 4-step verification toolkit for any claim.",
-        "unit": ""
-      },
-      {
-        "id": 125,
-        "title": "Bias In, Bias Out",
-        "desc": "How AI inherits human prejudice — and the real-world consequences.",
         "unit": ""
       },
       {
         "id": 127,
         "title": "AI & Privacy",
         "desc": "What your apps know about you — and why it matters.",
+        "unit": ""
+      },
+      {
+        "id": 125,
+        "title": "Bias In, Bias Out",
+        "desc": "How AI inherits human prejudice — and the real-world consequences.",
         "unit": ""
       },
       {
@@ -362,7 +302,7 @@ var DI_COURSES = {
       },
       {
         "id": 139,
-        "title": "Does It Actually Work?",
+        "title": "Build and test a useful assistant",
         "desc": "Define success, test for fairness, and see how the data decides the behaviour.",
         "unit": ""
       },
@@ -381,14 +321,8 @@ var DI_COURSES = {
     "lessons": [
       {
         "id": 1,
-        "title": "What is AI?",
+        "title": "What can AI actually do?",
         "desc": "Before opening a chatbot, list three digital services you used today. What decision did each make or help you make?",
-        "unit": "Foundations of AI"
-      },
-      {
-        "id": 2,
-        "title": "Can AI think?",
-        "desc": "A chatbot gives an original-looking answer and says it understands you. Decide what this establishes before deciding whether it can think.",
         "unit": "Foundations of AI"
       },
       {
@@ -428,12 +362,6 @@ var DI_COURSES = {
         "unit": "Foundations of AI"
       },
       {
-        "id": 45,
-        "title": "Can You Trust This Content?",
-        "desc": "Check evidence and provenance without guessing authorship from style.",
-        "unit": "Foundations of AI"
-      },
-      {
         "id": 51,
         "title": "How Chatbots Work: Prediction and Evidence",
         "desc": "Investigate how context changes a prediction, then audit claims against fictional Orbitball rules.",
@@ -447,8 +375,8 @@ var DI_COURSES = {
       },
       {
         "id": 9,
-        "title": "Prompting for a Real Audience",
-        "desc": "Write and test a useful brief using a fictional club email.",
+        "title": "Give AI a brief worth testing",
+        "desc": "Design a five-minute game for six pupils with no equipment and no elimination. All six must stay involved.",
         "unit": "Prompt Engineering & Research"
       },
       {
@@ -459,19 +387,13 @@ var DI_COURSES = {
       },
       {
         "id": 11,
-        "title": "Jobs & Automation",
+        "title": "Work, skills and your next move",
         "desc": "What's changing, what isn't, and what that means for your future.",
         "unit": "Prompt Engineering & Research"
       },
       {
-        "id": 12,
-        "title": "Better questions, better answers",
-        "desc": "Design a five-minute game for six pupils with no equipment and no elimination. All six must stay involved.",
-        "unit": "Prompt Engineering & Research"
-      },
-      {
         "id": 46,
-        "title": "Fact-Checking in the AI Age",
+        "title": "Investigate a claim before you share it",
         "desc": "Your 4-step verification toolkit for any claim.",
         "unit": "Prompt Engineering & Research"
       },

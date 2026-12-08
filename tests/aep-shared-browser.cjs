@@ -17,11 +17,10 @@ const BASE=process.env.COURSE_URL||'http://127.0.0.1:8000';
   assert(await p.locator('.journey-record').isVisible());
  }
  // Shared evidence is the same saved object through both entrances; earlier AEP work survives.
- await p.goto(BASE+'/index.html?lesson=1&evidence=1');await p.waitForSelector('[data-draft]');await seedJourney(p,101,'SHARED FOOTPRINT EVIDENCE connects the observed input and output.');await p.evaluate(()=>gsJumpSlide(gsSlides.length-1));
+ await p.goto(BASE+'/index.html?lesson=1&evidence=1');await p.waitForSelector('[data-inquiry-initial]');await seedJourney(p,101,'SHARED FOOTPRINT EVIDENCE connects the observed input and output.');await p.evaluate(()=>gsJumpSlide(gsSlides.length-1));
  await p.evaluate(()=>{localStorage.setItem('di_note_1_0','EARLIER AEP NOTE');localStorage.setItem('di_evidence_v1_1',JSON.stringify({response:'EARLIER AEP EVIDENCE',updatedAt:'2026-10-01'}));localStorage.setItem('di_gcse_v1','[104]');});
  await p.locator('#gsNextBtn').click();assert.deepEqual(await p.evaluate(()=>JSON.parse(localStorage.getItem('di_progress'))),[1]);assert.deepEqual(await p.evaluate(()=>JSON.parse(localStorage.getItem('di_gcse_v1'))),[104]);
- await p.locator('#diResultsPrimary').click();await p.waitForURL('**/removes.html?lesson=105&aep=2');await p.waitForSelector('#gsModal.open');
- await seedJourney(p,105);await p.evaluate(()=>gsJumpSlide(gsSlides.length-1));await p.locator('#gsNextBtn').click();await p.locator('#diResultsPrimary').click();await p.waitForURL('**/index.html?lesson=3');await p.waitForSelector('#aepLessonTitle');
+ await p.locator('#diResultsPrimary').click();await p.waitForURL('**/index.html?lesson=3');await p.waitForSelector('#aepLessonTitle');
  await p.goto(BASE+'/removes.html?lesson=101&evidence=1');await p.waitForSelector('.journey-record');assert((await p.locator('.journey-record').textContent()).includes('SHARED FOOTPRINT EVIDENCE'));
  await p.goto(BASE+'/portfolio.html?t=aep');const portfolio=await p.locator('#pfContent').textContent();for(const marker of ['SHARED FOOTPRINT EVIDENCE','EARLIER AEP NOTE','EARLIER AEP EVIDENCE'])assert(portfolio.includes(marker),marker);
  await p.goto(BASE+'/index.html?lesson=4');await p.waitForSelector('#gsModal.open');await p.evaluate(()=>gsCloseLesson());await p.waitForURL('**/index.html?section=units');assert(await p.locator('#section-units').isVisible());

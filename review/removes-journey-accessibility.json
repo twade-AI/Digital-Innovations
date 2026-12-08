@@ -2,84 +2,199 @@
   "results": [
     {
       "theme": "light",
+      "id": 140,
+      "stage": "start",
+      "violations": []
+    },
+    {
+      "theme": "light",
       "id": 106,
+      "stage": "learn",
       "violations": []
     },
     {
       "theme": "light",
-      "id": 125,
+      "id": 106,
+      "stage": "practice",
       "violations": []
     },
     {
       "theme": "light",
-      "id": 119,
+      "id": 101,
+      "stage": "practice",
+      "violations": []
+    },
+    {
+      "theme": "light",
+      "id": 108,
+      "stage": "practice",
+      "violations": []
+    },
+    {
+      "theme": "light",
+      "id": 107,
+      "stage": "practice",
       "violations": []
     },
     {
       "theme": "light",
       "id": 110,
+      "stage": "practice",
       "violations": []
     },
     {
       "theme": "light",
-      "id": 117,
+      "id": 137,
+      "stage": "practice",
+      "violations": []
+    },
+    {
+      "theme": "light",
+      "id": 139,
+      "stage": "practice",
+      "violations": []
+    },
+    {
+      "theme": "light",
+      "id": 121,
+      "stage": "practice",
+      "violations": []
+    },
+    {
+      "theme": "dark",
+      "id": 140,
+      "stage": "start",
       "violations": []
     },
     {
       "theme": "dark",
       "id": 106,
+      "stage": "learn",
       "violations": []
     },
     {
       "theme": "dark",
-      "id": 125,
+      "id": 106,
+      "stage": "practice",
       "violations": []
     },
     {
       "theme": "dark",
-      "id": 119,
+      "id": 101,
+      "stage": "practice",
+      "violations": []
+    },
+    {
+      "theme": "dark",
+      "id": 108,
+      "stage": "practice",
+      "violations": []
+    },
+    {
+      "theme": "dark",
+      "id": 107,
+      "stage": "practice",
       "violations": []
     },
     {
       "theme": "dark",
       "id": 110,
+      "stage": "practice",
       "violations": []
     },
     {
       "theme": "dark",
-      "id": 117,
+      "id": 137,
+      "stage": "practice",
+      "violations": []
+    },
+    {
+      "theme": "dark",
+      "id": 139,
+      "stage": "practice",
+      "violations": []
+    },
+    {
+      "theme": "dark",
+      "id": 121,
+      "stage": "practice",
+      "violations": []
+    },
+    {
+      "theme": "high",
+      "id": 140,
+      "stage": "start",
       "violations": []
     },
     {
       "theme": "high",
       "id": 106,
+      "stage": "learn",
       "violations": []
     },
     {
       "theme": "high",
-      "id": 125,
+      "id": 106,
+      "stage": "practice",
       "violations": []
     },
     {
       "theme": "high",
-      "id": 119,
+      "id": 101,
+      "stage": "practice",
+      "violations": []
+    },
+    {
+      "theme": "high",
+      "id": 108,
+      "stage": "practice",
+      "violations": []
+    },
+    {
+      "theme": "high",
+      "id": 107,
+      "stage": "practice",
       "violations": []
     },
     {
       "theme": "high",
       "id": 110,
+      "stage": "practice",
       "violations": []
     },
     {
       "theme": "high",
-      "id": 117,
+      "id": 137,
+      "stage": "practice",
+      "violations": []
+    },
+    {
+      "theme": "high",
+      "id": 139,
+      "stage": "practice",
+      "violations": []
+    },
+    {
+      "theme": "high",
+      "id": 121,
+      "stage": "practice",
+      "violations": []
+    },
+    {
+      "theme": "light",
+      "page": "growth",
+      "violations": []
+    },
+    {
+      "theme": "dark",
+      "page": "growth",
+      "violations": []
+    },
+    {
+      "theme": "high",
+      "page": "growth",
       "violations": []
     }
   ],
-  "layout": {
-    "viewport": 320,
-    "document": 320,
-    "slide": 320,
-    "client": 320
-  }
+  "reflow320At200Percent": true
 }

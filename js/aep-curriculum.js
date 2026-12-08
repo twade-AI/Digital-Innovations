@@ -1,26 +1,28 @@
 /* AEP course slots retain their IDs for existing progress. Shared teaching has one source. */
 var AEP_SHARED_LESSONS = {
   "1": 101,
-  "2": 105,
+
   "4": 138,
   "5": 125,
   "6": 127,
   "7": 129,
-  "9": 113,
+  "9": 107,
   "10": 115,
   "11": 126,
-  "12": 107,
+
   "13": 119,
   "15": 137,
   "16": 128,
   "44": 133,
-  "45": 120,
+
   "46": 122,
   "48": 106,
   "51": 102,
   "58": 131
 };
+var AEP_SLOT_REDIRECTS={2:1,12:9,45:46};
 (function(){
+  UNITS.forEach(function(u){u.lessons=u.lessons.filter(function(l){return !AEP_SLOT_REDIRECTS[l.id];});u.lessons.forEach(function(l){if(l.prereqs)l.prereqs=Array.from(new Set(l.prereqs.map(function(id){return AEP_SLOT_REDIRECTS[id]||id;}))).filter(function(id){return id!==l.id;});});});
   var canonical=GCSE_UNITS.flatMap(function(u){return u.lessons;});
   UNITS.forEach(function(u){u.lessons.forEach(function(l){
     var id=AEP_SHARED_LESSONS[l.id];if(!id)return;
@@ -30,6 +32,7 @@ var AEP_SHARED_LESSONS = {
   });});
 })();
 function aepLessonURL(id,evidence){
+  id=AEP_SLOT_REDIRECTS[id]||id;
   var source=AEP_SHARED_LESSONS[id];
   return (source?'removes.html?lesson='+source+'&aep='+id:'index.html?lesson='+id)+(evidence?'&evidence=1':'');
 }

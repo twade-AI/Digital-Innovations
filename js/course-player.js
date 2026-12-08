@@ -49,6 +49,7 @@
   function gsLoadDates() { try { return JSON.parse(localStorage.getItem(GS_DATES_KEY)) || {}; } catch(e) { return {}; } }
   function gsSaveDates(d) { try { localStorage.setItem(GS_DATES_KEY, JSON.stringify(d)); } catch(e){} }
   function gsMarkDone(id) {
+    if(!gsGetLesson(id))return false;
     if (window.DI_JOURNEY && !DI_JOURNEY.complete(id)) return false;
     var wasDone = gsDone.has(id);
     gsDone.add(id);
@@ -249,13 +250,13 @@
   function gsShowComplete() {
     var el = document.getElementById('gsComplete');
     if (el) el.classList.add('visible');
-    var completedDate = localStorage.getItem('gs_completed_date') || new Date().toISOString().slice(0,10);
+    var completedDate = localStorage.getItem('gs_completed_date_30') || new Date().toISOString().slice(0,10);
     var dateEl = document.getElementById('gsCertDate');
     if (dateEl) dateEl.textContent = new Date(completedDate).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
-    var certId = localStorage.getItem('gs_cert_id');
+    var certId = localStorage.getItem('gs_cert_id_30');
     if (!certId) {
-      certId = 'DI-REMOVES-' + completedDate.replace(/-/g,'') + '-' + Math.random().toString(36).slice(2,6).toUpperCase();
-      localStorage.setItem('gs_cert_id', certId);
+      certId = 'DI-REMOVES30-' + completedDate.replace(/-/g,'') + '-' + Math.random().toString(36).slice(2,6).toUpperCase();
+      localStorage.setItem('gs_cert_id_30', certId);
     }
     var idEl = document.getElementById('gsCertId');
     if (idEl) idEl.textContent = certId;
@@ -263,15 +264,15 @@
     var inp = document.getElementById('gsCertNameInput');
     if (inp && savedName) inp.value = savedName;
     gsUpdateCertName(savedName);
-    localStorage.setItem('gs_completed_date', completedDate);
+    localStorage.setItem('gs_completed_date_30', completedDate);
   }
 
   /* Builds the public verification URL for this pupil's cert.
      Stateless — the URL contains everything verify.html needs. */
   function gsBuildShareURL() {
     var name = (localStorage.getItem('gs_cert_name') || '').trim();
-    var date = localStorage.getItem('gs_completed_date') || new Date().toISOString().slice(0,10);
-    var id   = localStorage.getItem('gs_cert_id') || '';
+    var date = localStorage.getItem('gs_completed_date_30') || new Date().toISOString().slice(0,10);
+    var id   = localStorage.getItem('gs_cert_id_30') || '';
     if (!name || !id) return '';
     var base = window.location.href.replace(/removes\.html.*$/, '');
     return base + 'verify.html?t=removes&id=' + encodeURIComponent(id) +
@@ -409,7 +410,7 @@
     }
     if (slide.journey && window.DI_JOURNEY) {
       DI_JOURNEY.remember(gsCurrentId, slide);
-      DI_JOURNEY.bind(area, gsCurrentId, slide, gsSlides, {next:'gsNextBtn',dots:'gsDots'});
+      DI_JOURNEY.bind(area, gsCurrentId, slide, gsSlides, {next:'gsNextBtn',dots:'gsDots',render:gsRenderSlide});
       return;
     }
     // Notes textarea — wrap in try so a notes failure doesn't nuke
@@ -1068,6 +1069,7 @@
   var gsTotal=GCSE_UNITS.reduce(function(s,u){return s+u.lessons.length;},0);
   if(gsDone.size===gsTotal)gsShowComplete();
   var entryParams=new URLSearchParams(location.search),entryLesson=Number(entryParams.get('lesson'));
+  if(window.REMOVES_LESSON_REDIRECTS&&REMOVES_LESSON_REDIRECTS[entryLesson]){entryLesson=REMOVES_LESSON_REDIRECTS[entryLesson];entryParams.set('lesson',entryLesson);history.replaceState(null,'','?'+entryParams.toString());}
   if(GCSE_UNITS.some(function(u){return u.lessons.some(function(l){return l.id===entryLesson;});})){
     gsOpenLesson(entryLesson);
     if(entryParams.get('evidence')==='1'){var evidenceIndex=gsSlides.findIndex(function(s){return s.type==='evidence';});gsJumpSlide(Math.max(0,evidenceIndex));}

@@ -1,52 +1,51 @@
-# Removes independent learning update
+# Thirty investigations: independent learning and visible progress
 
-The 40-lesson course now uses a connected investigation in each lesson. Pupils read the explanation and example, complete two guided decisions, save one response, tackle a changed case and review the resulting learning record. The course retains its 38 model activities and two videos as optional explorations. Longer unit projects have their own optional time estimates.
+## The change
 
-## Completion and saved work
+Removes now has 30 lessons in six units of five. Each lesson begins with an ungraded first judgement, teaches through an annotated example and an alternative approach, then requires an investigation, three checked questions and a final reasoned response. A changed case and a reviewed learning record complete the lesson. First views and first attempts remain visible.
 
-- All 40 lessons have three tailored checks: 120 in total, with feedback and retries. Numeric questions check calculations; decision questions explain each option.
-- Later stages remain locked until the preceding required work is complete. Forward navigation, keyboard/swipe handlers, slide links, direct evidence URLs and the completion function use the same requirements.
-- A short written response is required alongside the checked decisions. Its length check establishes that a response exists; it does not grade the reasoning.
-- Completion requires a reviewed, saved learning record. XP is awarded once. The record preserves first attempts and corrections.
-- The exact stage and work resume after closing or reloading. Backup/restore includes the new records. A download is available before completion as well as afterwards.
-- Earlier completion records are archived when the new route is loaded. Earlier notes and evidence are preserved; the course explains why the updated checks need completing.
-- Shared Passport and AEP lessons use the same canonical practice and evidence. Course completion remains separate. The Passport still contains 20 lessons.
+Eight interaction formats serve different purposes: sorting, claim audits, sequencing, response repair, decisions with consequences, budget allocation, assistant test benches and source tracing. The decision rooms accept several positions; their requirements concern inspected evidence and an explained judgement, not agreement with a prescribed ethical opinion. Each chosen policy meets a new situation for the pupil to address.
 
-## Content and presentation
+The existing optional explorations remain where they support the active lessons. The core estimate is 35–45 minutes; pupil observation should test that estimate and the reading load. Additional project pathways remain separate.
 
-The revised explanations and worked examples remain. Each lesson has a tailored fictional case, two guided checks, one coherent task and a transfer question. Source cards and further reading remain available. Four new explanatory visuals cover ratios, medal measures, source chains and subgroup results.
+## The curriculum
 
-The lesson navigator names the stages. Progress measures learning actions rather than slide position. Optional explorations and longer projects are labelled. The core estimate is 25–35 minutes and should be checked in a pupil trial.
+| Unit | Five lessons, in order |
+| --- | --- |
+| Understand and question AI | 101 What can AI actually do?; 102 Prediction and evidence; 104 Who chooses what you see?; 135 How we talk about AI; 136 Should I use AI here? |
+| Learn with AI | 106 Study partner; 107 Give AI a brief worth testing; 108 Notebook: summarise, question and verify; 109 Build revision that makes you think; 110 Better answers with feedback |
+| Create, test and improve | 114 Data and charts; 115 Design to a brief; 116 Organisation and automation; 134 Agents and permissions; 139 Build and test a useful assistant |
+| Investigate evidence | 119 Deepfakes; 121 Trace misinformation; 122 Investigate a claim; 127 Privacy; 138 Model documentation and testing |
+| Make responsible decisions | 124 Access and who benefits; 125 Bias and subgroup results; 137 Environmental trade-offs; 128 Regulation and scope; 129 Ethics in action |
+| Shape your digital future | 126 Work, skills and your next move; 130 Attention and wellbeing; 131 AI relationships; 140 Accessible redesign; 133 Your AI operating rules |
 
-Older chatbot, energy and fairness activities now distinguish simulations and assumptions from established results. In particular, prompt context is distinguished from training, energy comparisons use explicit scenario inputs, and proposed fairness interventions require evaluation.
+Ten earlier lesson slots are combined: 103 and 105 → 101; 123 → 104; 111 and 117 → 108; 112 → 109; 113 → 107; 118 → 139; 120 → 122; 132 → 126. The relevant concepts are taught in the receiving lesson rather than appended as another full deck. Old links redirect. Underlying earlier decks and browser work keys remain available for archival compatibility and backup.
 
-## Material adapted from the shared Drive
+The Passport selects 20 of these lessons. It includes Robot Headteacher in place of the retired traps lesson and uses four stages of five. Shared AEP slots reference the same canonical investigations. Three repeated AEP slots are retired with aliases (2 → 1, 12 → 9, 45 → 46), leaving 56 distinct AEP lessons, including the 40 specialist lessons. Completion remains separate by course.
 
-Reviewed 8 December 2026. Six existing canonical lessons were strengthened; no lessons were added. Classroom pairing and Classroom-file dependencies were replaced with independent instructions and supplied practice sources. Live tool practice is optional, with on-screen alternatives. The current task rules remain authoritative; the older unit guide's draft-policy reference was not imported.
+## Progress and teacher review
 
-| Existing lesson | Adaptation | Teaching source |
-| --- | --- | --- |
-| 106 · AI as a study partner | Try, ask for one hint, check both ratio and total, then explain without AI. | [Study partner slides, updated 9 November](https://docs.google.com/presentation/d/12eubzGaQaVt0b1EeCEpHldHGFcNzOpb-Eq0LkZCVxIs) |
-| 108 · Summarising | Select a source in Notebook, retain the limitation, open the cited passage and write a summary independently. | [Notebook introduction, updated 12 November](https://docs.google.com/presentation/d/199Tx8Azti-bd0gc9uebLTFPFmBkDD2sEbIsTrZd5KHA) |
-| 109 · Quizzing | “Don't steal the struggle”: build a small quiz, inspect plausible distractors, verify two answers, improve one feature and attempt a fresh question. | [Quizzing slides, updated 25 November](https://docs.google.com/presentation/d/1czohvmNt964ewgFt8t4nqhyFvLaR07JT2tw8Jq-e2qE) |
-| 110 · Better answers with feedback | Robot Headteacher replaces the lunch-queue case in the active journey. A three-question coach challenges reasoning; the pupil owns the verdict. The transfer case adds a hearing and appeal. | [Revised lesson, updated 3 December](https://docs.google.com/presentation/d/1S6rfQlUzbvhF4BiLsfIZwXnbAw8bTcLOszR0NgbjHwU) and [pupil worksheet](https://docs.google.com/document/d/1Mr-vfrRmqi4l9dTbH-OxcGp6d2qXSIDCLteX_S9gLBU) |
-| 112 · Revision toolkit | Make one small resource in Studio, attempt it, check an answer and plan a realistic return. | [Notebook teacher plan](https://docs.google.com/document/d/1rUMuvI1gnIq7-gDf6MIQMpXYTiro5tTEJ78z06R-Utc) |
-| 117 · Sources and citations | Sources → Chat → Studio; deliberate source selection, passage-level checking, web-source evaluation and use of the generated resource. | [Notebook introduction](https://docs.google.com/presentation/d/199Tx8Azti-bd0gc9uebLTFPFmBkDD2sEbIsTrZd5KHA) and [teacher plan](https://docs.google.com/document/d/1rUMuvI1gnIq7-gDf6MIQMpXYTiro5tTEJ78z06R-Utc) |
+`growth.html` provides five capability checks: evidence, learning, privacy/authority, ethical trade-offs and judgement. A starting snapshot preserves first answers and the number of lessons already completed. A fresh challenge opens after five completed lessons; a third set of cases opens seven days after that challenge. Attempts are immutable, with timestamps and a self-declaration of unaided work. The scenarios differ between phases.
 
-The older lunch-queue deck remains in the underlying legacy source for archival compatibility; the active 110 journey replaces its teaching, case, checks and source cards. Source links here document provenance, and are not required for pupil access. No claims from the unreviewed MIT PDF were imported. The separate Climate Innovation pathway is unchanged.
+The page reports supported choices separately by capability and phase. It does not claim that a short sample measures mastery, validates a grade or establishes a causal course effect. It also downloads a readable teacher review pack containing up to five completed examples, their first and final reasoning, and a rubric with separate evidence, checking and judgement criteria. A teacher can discuss a fresh example and annotate the pack for printing. Those edits are not automatically saved in the downloaded HTML file.
 
-## Validation
+The whole review works locally, without server uploads or account requirements. Backup/restore includes the investigation and snapshot records through the existing explicit allowlist. Earlier completion records are archived; completing the updated activities is required for the new version. Earlier notes and evidence are retained.
 
-Run from the repository root with a local HTTP server:
+## Shared Drive adaptations retained
 
-```sh
-node tests/removes-journey.cjs
-COURSE_URL=http://127.0.0.1:3000 CHROMIUM_PATH=/usr/bin/chromium node tests/removes-journey-browser.cjs
-node tools/build-fluency-standalone.mjs
-```
+The newer material still informs the consolidated course:
 
-The dedicated browser regression covers completion bypasses, incorrect-answer feedback, the response requirement, exact resumption, first attempts, XP, Passport/AEP sharing, portfolio evidence, standalone export and offline use. It renders all 240 route screens at 1440 and 390 pixels. Additional existing browser suites cover AEP sequence, earlier notes, backup/restore, teaching guidance and project routes.
+- [Study partner slides, 9 November](https://docs.google.com/presentation/d/12eubzGaQaVt0b1EeCEpHldHGFcNzOpb-Eq0LkZCVxIs): try, ask for one hint, check, explain.
+- [Notebook introduction, 12 November](https://docs.google.com/presentation/d/199Tx8Azti-bd0gc9uebLTFPFmBkDD2sEbIsTrZd5KHA): Sources → Chat → Studio; inspect citations and use the resource.
+- [Quizzing, 25 November](https://docs.google.com/presentation/d/1czohvmNt964ewgFt8t4nqhyFvLaR07JT2tw8Jq-e2qE): “Don’t steal the struggle”; attempt, inspect feedback, improve, apply.
+- [Robot Headteacher, 3 December](https://docs.google.com/presentation/d/1S6rfQlUzbvhF4BiLsfIZwXnbAw8bTcLOszR0NgbjHwU) and [worksheet](https://docs.google.com/document/d/1Mr-vfrRmqi4l9dTbH-OxcGp6d2qXSIDCLteX_S9gLBU): challenge reasoning through questions while the pupil owns the verdict.
 
-Targeted accessibility checks covered the new practice screens in light, dark and high-contrast settings, plus a 320-pixel layout. These are browser and automated checks; a pupil trial remains the test of clarity, workload and learning value.
+Pupils use supplied fictional material; access to these Drive files is not required. The older unit guide’s draft-policy reference was not imported.
 
-The pull-request workflow runs the completion/content tests and checks that the generated Passport export matches its source.
+## Verification
+
+Run `node tests/removes-journey.cjs` for all 30 investigations, 90 checked questions, progression gates, immutable first views, evidence preservation, failed storage, the three review phases and the moderation pack. Run `tests/removes-journey-browser.cjs` against a local server for actual controls, all eight interaction formats, old links, shared courses, responsive rendering, downloaded records and offline use.
+
+Existing curriculum, AEP, parent and evidence checks cover counts and shared-content compatibility. `tools/build-fluency-standalone.mjs` regenerates the 20-lesson downloadable Passport. The local standalone export includes lesson investigations and records; the separate learning-review page belongs to the hosted course.
+
+Validation on 8 December 2026: the lesson browser sweep rendered 181 screens at desktop and phone widths; all eight investigation formats, redirects, progress gates, exports and offline routes passed. Shared AEP navigation and separate progress passed, as did work backup/restore and the existing teaching/reading checks. Thirty-three sampled accessibility checks across light, dark and high-contrast settings found no violations, with 320-pixel reflow at enlarged text. These checks establish software behaviour, not learning effectiveness; a pupil pilot should test clarity, workload and the usefulness of the evidence.

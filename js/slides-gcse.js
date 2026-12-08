@@ -1,17 +1,17 @@
-/* Canonical Removes curriculum: exactly 40 lessons. Updated teaching replaces existing IDs.
+/* Canonical Removes curriculum: 30 lessons in six units. Updated teaching replaces existing IDs.
    Source mapping and saved-work behaviour: review/removes-consolidation.html. */
 var GCSE_UNITS = [
   {
     "id": "g1",
-    "title": "Unit 1: Understanding AI",
+    "title": "Unit 1: Understand and question AI",
     "color": "#9b1844",
     "ailit": "Engage with AI",
     "lessons": [
       {
         "id": 101,
-        "title": "What is AI?",
+        "title": "What can AI actually do?",
         "icon": "🤖",
-        "time": "~30–40 min",
+        "time": "~35–45 min",
         "desc": "Before opening a chatbot, list three digital services you used today. What decision did each make or help you make?",
         "revision": "r3"
       },
@@ -19,23 +19,15 @@ var GCSE_UNITS = [
         "id": 102,
         "title": "How Chatbots Work: Prediction and Evidence",
         "icon": "💬",
-        "time": "~30–40 min",
+        "time": "~35–45 min",
         "desc": "Investigate how context changes a prediction, then audit claims against fictional Orbitball rules.",
         "revision": "r3"
       },
       {
-        "id": 103,
-        "title": "Types of AI",
-        "icon": "🗂️",
-        "time": "~30–40 min",
-        "desc": "Compare a spam filter, a music recommendation and an image generator. Classify the function before discussing whether a system is “intelligent”.",
-        "revision": "r3"
-      },
-      {
         "id": 104,
-        "title": "Why am I seeing this?",
+        "title": "Who chooses what you see?",
         "icon": "📱",
-        "time": "~30–40 min",
+        "time": "~35–45 min",
         "desc": "Alex watches out of curiosity. The app starts showing more snake videos. What can it observe? What is it trying to predict? What might count as success?",
         "revision": "r3"
       },
@@ -43,23 +35,22 @@ var GCSE_UNITS = [
         "id": 135,
         "title": "How we talk about AI",
         "icon": "🗣️",
-        "time": "~30–40 min",
+        "time": "~35–45 min",
         "desc": "Investigate friendly language, trust and permission before an AI assistant acts.",
         "revision": "r3"
       },
       {
-        "id": 105,
-        "title": "Can AI think?",
-        "icon": "🧠",
-        "time": "~30–40 min",
-        "desc": "A chatbot gives an original-looking answer and says it understands you. Decide what this establishes before deciding whether it can think.",
-        "revision": "r3"
+        "id": 136,
+        "title": "Should I Even Use AI Here?",
+        "icon": "🧭",
+        "time": "~35–45 min",
+        "desc": "The rarest AI skill: knowing when NOT to use it. Automate, augment or avoid."
       }
     ]
   },
   {
     "id": "g2",
-    "title": "Unit 2: AI for Study & Revision",
+    "title": "Unit 2: Learn with AI",
     "color": "#10b981",
     "ailit": "Create & Manage AI",
     "lessons": [
@@ -67,31 +58,31 @@ var GCSE_UNITS = [
         "id": 106,
         "title": "AI as your study partner",
         "icon": "📚",
-        "time": "~30–40 min",
+        "time": "~35–45 min",
         "desc": "A fictional sports club needs 1.4 litres of juice and water in the ratio 2:5. Try the problem before asking for help.",
         "revision": "r3"
       },
       {
         "id": 107,
-        "title": "Better questions, better answers",
+        "title": "Give AI a brief worth testing",
         "icon": "❓",
-        "time": "~30–40 min",
+        "time": "~35–45 min",
         "desc": "Design a five-minute game for six pupils with no equipment and no elimination. All six must stay involved.",
         "revision": "r3"
       },
       {
         "id": 108,
-        "title": "Using AI to summarise",
+        "title": "Notebook: summarise, question and verify",
         "icon": "📝",
-        "time": "~30–40 min",
+        "time": "~35–45 min",
         "desc": "Can an attractive summary hide the most important limitation? Read the cool-roof source before generating anything.",
         "revision": "r3"
       },
       {
         "id": 109,
-        "title": "Quizzing yourself with AI",
+        "title": "Build revision that makes you think",
         "icon": "🧪",
-        "time": "~30–40 min",
+        "time": "~35–45 min",
         "desc": "You scored 10/10. Can you explain an answer? Build, test and improve a quiz that makes you think.",
         "revision": "r3"
       },
@@ -99,42 +90,18 @@ var GCSE_UNITS = [
         "id": 110,
         "title": "Better answers with AI feedback",
         "icon": "✏️",
-        "time": "~30–40 min",
+        "time": "~35–45 min",
         "desc": "Would you trust a robot headteacher? Use questions and feedback to test your reasoning, then make your own verdict.",
-        "revision": "r3"
-      },
-      {
-        "id": 111,
-        "title": "Avoiding the traps",
-        "icon": "⚠️",
-        "time": "~30–40 min",
-        "desc": "An AI recommends immediately replacing every school roof. It claims cool roofs generate electricity and guarantee a 30% saving. Check both claims.",
-        "revision": "r3"
-      },
-      {
-        "id": 112,
-        "title": "Your revision toolkit",
-        "icon": "🛠️",
-        "time": "~30–40 min",
-        "desc": "Build a small kit you will actually test. Choose a current topic with a short approved source, or use the memory-lab card.",
         "revision": "r3"
       }
     ]
   },
   {
     "id": "g3",
-    "title": "Unit 3: Practical AI Skills",
+    "title": "Unit 3: Create, test and improve",
     "color": "#f59e0b",
     "ailit": "Create & Manage AI",
     "lessons": [
-      {
-        "id": 113,
-        "title": "Prompting for a Real Audience",
-        "icon": "🎯",
-        "time": "~35–45 min",
-        "desc": "Write and test a useful brief using a fictional club email.",
-        "revision": "r3"
-      },
       {
         "id": 114,
         "title": "Evaluating AI Output: Data and Charts",
@@ -160,40 +127,24 @@ var GCSE_UNITS = [
         "revision": "r3"
       },
       {
-        "id": 136,
-        "title": "Should I Even Use AI Here?",
-        "icon": "🧭",
-        "time": "~25 min",
-        "desc": "The rarest AI skill: knowing when NOT to use it. Automate, augment or avoid."
-      },
-      {
-        "id": 117,
-        "title": "Working with AI Tools: Sources and Citations",
-        "icon": "💻",
-        "time": "~35–45 min",
-        "desc": "Build a source-based notebook and test what its answers can actually support.",
-        "revision": "r3"
-      },
-      {
-        "id": 118,
-        "title": "Prompt Engineering Challenge",
-        "icon": "🏆",
-        "time": "~35–45 min",
-        "desc": "Build a tiny checklist assistant, test an awkward input and present the evidence.",
-        "revision": "r3"
-      },
-      {
         "id": 134,
         "title": "AI Agents — When AI Does the Doing",
         "icon": "🤝",
-        "time": "~35 min",
+        "time": "~35–45 min",
         "desc": "The biggest shift in AI since ChatGPT: systems that don't just answer — they act."
+      },
+      {
+        "id": 139,
+        "title": "Build and test a useful assistant",
+        "icon": "🧪",
+        "time": "~35–45 min",
+        "desc": "Define success, test for fairness, and see how the data decides the behaviour."
       }
     ]
   },
   {
     "id": "g4",
-    "title": "Unit 4: AI, Truth & Media",
+    "title": "Unit 4: Investigate evidence",
     "color": "#ef4444",
     "ailit": "Engage with AI",
     "lessons": [
@@ -201,42 +152,42 @@ var GCSE_UNITS = [
         "id": 119,
         "title": "Deepfakes & Synthetic Media",
         "icon": "🎭",
-        "time": "~25 min",
+        "time": "~35–45 min",
         "desc": "What deepfakes are, how they're made and why they matter."
-      },
-      {
-        "id": 120,
-        "title": "Can You Trust This Content?",
-        "icon": "👁️",
-        "time": "~20 min",
-        "desc": "Check evidence and provenance without guessing authorship from style."
       },
       {
         "id": 121,
         "title": "Misinformation & AI",
         "icon": "📢",
-        "time": "~25 min",
+        "time": "~35–45 min",
         "desc": "Why false things spread faster — and how AI is making it worse."
       },
       {
         "id": 122,
-        "title": "Fact-Checking in the AI Age",
+        "title": "Investigate a claim before you share it",
         "icon": "✅",
-        "time": "~25 min",
+        "time": "~35–45 min",
         "desc": "Your 4-step verification toolkit for any claim."
       },
       {
-        "id": 123,
-        "title": "Filter Bubbles & Algorithms",
-        "icon": "🔄",
-        "time": "~20 min",
-        "desc": "The hidden curator shaping everything you see online."
+        "id": 127,
+        "title": "AI & Privacy",
+        "icon": "🔒",
+        "time": "~35–45 min",
+        "desc": "What your apps know about you — and why it matters."
+      },
+      {
+        "id": 138,
+        "title": "Looking Inside the Black Box",
+        "icon": "🔬",
+        "time": "~35–45 min",
+        "desc": "Read a model card and judge an AI system without writing a line of code."
       }
     ]
   },
   {
     "id": "g5",
-    "title": "Unit 5: AI, Society & Ethics",
+    "title": "Unit 5: Make responsible decisions",
     "color": "#8b5cf6",
     "ailit": "Engage with AI",
     "lessons": [
@@ -244,114 +195,78 @@ var GCSE_UNITS = [
         "id": 124,
         "title": "Who Benefits from AI?",
         "icon": "🌍",
-        "time": "~20 min",
+        "time": "~35–45 min",
         "desc": "Access, wealth and the growing digital divide."
       },
       {
         "id": 125,
         "title": "Bias In, Bias Out",
         "icon": "⚖️",
-        "time": "~25 min",
+        "time": "~35–45 min",
         "desc": "How AI inherits human prejudice — and the real-world consequences."
       },
       {
         "id": 137,
         "title": "The Environmental Cost of AI",
         "icon": "🌱",
-        "time": "~20 min",
+        "time": "~35–45 min",
         "desc": "The energy, water and minerals behind every prompt — and the habit of asking for a greener alternative."
-      },
-      {
-        "id": 126,
-        "title": "Jobs & Automation",
-        "icon": "🏭",
-        "time": "~20 min",
-        "desc": "What's changing, what isn't, and what that means for your future."
-      },
-      {
-        "id": 127,
-        "title": "AI & Privacy",
-        "icon": "🔒",
-        "time": "~20 min",
-        "desc": "What your apps know about you — and why it matters."
       },
       {
         "id": 128,
         "title": "Regulation & Control",
         "icon": "📜",
-        "time": "~20 min",
+        "time": "~35–45 min",
         "desc": "Who makes the rules for AI — governments, companies, or nobody?"
       },
       {
         "id": 129,
         "title": "AI Ethics in Action",
         "icon": "🤔",
-        "time": "~25 min",
+        "time": "~35–45 min",
         "desc": "Real dilemmas with no easy right answer."
       }
     ]
   },
   {
-    "id": "g7",
-    "title": "Unit 6: Shaping AI — From User to Builder",
+    "id": "g6",
+    "title": "Unit 6: Shape your digital future",
     "color": "#0ea5e9",
     "ailit": "Shape AI",
     "lessons": [
       {
-        "id": 138,
-        "title": "Looking Inside the Black Box",
-        "icon": "🔬",
-        "time": "~25 min",
-        "desc": "Read a model card and judge an AI system without writing a line of code."
+        "id": 126,
+        "title": "Work, skills and your next move",
+        "icon": "🏭",
+        "time": "~35–45 min",
+        "desc": "What's changing, what isn't, and what that means for your future."
       },
-      {
-        "id": 139,
-        "title": "Does It Actually Work?",
-        "icon": "🧪",
-        "time": "~25 min",
-        "desc": "Define success, test for fairness, and see how the data decides the behaviour."
-      },
-      {
-        "id": 140,
-        "title": "Redesigning AI for Everyone",
-        "icon": "🛠️",
-        "time": "~25 min",
-        "desc": "Propose real improvements that make AI fairer and more useful — you finish as a shaper, not just a user."
-      }
-    ]
-  },
-  {
-    "id": "g6",
-    "title": "Unit 7: AI, Wellbeing & Your Future",
-    "color": "#009fe3",
-    "ailit": "Engage with AI",
-    "lessons": [
       {
         "id": 130,
         "title": "Algorithms & Your Mental Health",
         "icon": "💚",
-        "time": "~20 min",
+        "time": "~35–45 min",
         "desc": "How recommendation systems affect mood, self-image and what you believe."
       },
       {
         "id": 131,
         "title": "AI Relationships",
         "icon": "💬",
-        "time": "~25 min",
+        "time": "~35–45 min",
         "desc": "Chatbots as friends and companions — what's the risk?"
       },
       {
-        "id": 132,
-        "title": "Careers in an AI World",
-        "icon": "🚀",
-        "time": "~25 min",
-        "desc": "The skills that matter most when AI can do so much."
+        "id": 140,
+        "title": "Redesigning AI for Everyone",
+        "icon": "🛠️",
+        "time": "~35–45 min",
+        "desc": "Propose real improvements that make AI fairer and more useful — you finish as a shaper, not just a user."
       },
       {
         "id": 133,
         "title": "You & AI",
         "icon": "🌟",
-        "time": "~20 min",
+        "time": "~35–45 min",
         "desc": "Write your personal AI manifesto and decide how you want to engage."
       }
     ]
@@ -4515,7 +4430,7 @@ var SLIDES_GCSE = {
     {
       "type": "hook",
       "title": "You &amp; AI",
-      "body": "You've spent 40 lessons examining AI from every angle — technical (how it actually works), social (who benefits, who pays), ethical (bias, responsibility, dignity), personal (your attention, your relationships, your career) — and you've learned not just to use AI but to manage and shape it. You've met Robert Williams (wrongly arrested by facial recognition in Detroit, 2020), the Kenyan moderators training RLHF for less than $2 an hour, Frances Haugen's leaked 2021 Instagram research, the Slovakia 2023 election audio, the Hong Kong £20M deepfake fraud, the Post Office Horizon scandal, and Mata v. Avianca — the lawyer sanctioned for citing AI-hallucinated cases. The question now isn't what AI can do. It's what <em>you</em> are going to do about it.<div class=\"hook-stats-row\"><div class=\"hook-stat-mini\"><span class=\"sv\">40</span><span class=\"sl\">lessons across 7 units — you're now more literate than most adults</span></div><div class=\"hook-stat-mini\"><span class=\"sv\">4</span><span class=\"sl\">AILit domains mastered: engage, create, manage, shape</span></div><div class=\"hook-stat-mini\"><span class=\"sv\">1</span><span class=\"sl\">course — now reading the technology rather than being read by it</span></div></div>",
+      "body": "You've spent 30 lessons examining AI from every angle — technical (how it actually works), social (who benefits, who pays), ethical (bias, responsibility, dignity), personal (your attention, your relationships, your career) — and you've learned not just to use AI but to manage and shape it. You've met Robert Williams (wrongly arrested by facial recognition in Detroit, 2020), the Kenyan moderators training RLHF for less than $2 an hour, Frances Haugen's leaked 2021 Instagram research, the Slovakia 2023 election audio, the Hong Kong £20M deepfake fraud, the Post Office Horizon scandal, and Mata v. Avianca — the lawyer sanctioned for citing AI-hallucinated cases. The question now isn't what AI can do. It's what <em>you</em> are going to do about it.<div class=\"hook-stats-row\"><div class=\"hook-stat-mini\"><span class=\"sv\">30</span><span class=\"sl\">lessons across 6 units — review what you can explain</span></div><div class=\"hook-stat-mini\"><span class=\"sv\">4</span><span class=\"sl\">AILit domains explored: engage, create, manage, shape</span></div><div class=\"hook-stat-mini\"><span class=\"sv\">1</span><span class=\"sl\">course — now reading the technology rather than being read by it</span></div></div>",
       "callout": "The most important thing you can do: keep questioning. Never accept AI output, AI systems, or AI decisions at face value. Be the human in the loop."
     },
     {
@@ -4710,14 +4625,14 @@ var SLIDES_GCSE = {
             "Only use AI for homework"
           ],
           "correct": 2,
-          "explanation": "AI is a powerful tool — not an authority. Thoughtful, critical engagement is the skill you've been building for 40 lessons."
+          "explanation": "AI is a powerful tool — not an authority. Thoughtful, critical engagement is the skill you've been building for 30 lessons."
         }
       ]
     },
     {
       "type": "exit-ticket",
       "title": "Final Commitment",
-      "prompt": "After 40 lessons — write the one sentence you most want your future self (in one year's time) to read back about how you will engage with AI.",
+      "prompt": "After 30 lessons — write the one sentence you most want your future self (in one year's time) to read back about how you will engage with AI.",
       "body": "This saves to your device. Come back and re-read it. See if you've kept your word."
     },
     {
@@ -6306,3 +6221,6 @@ var SLIDES_GCSE = {
     }
   ]
 };
+
+// Retired lesson links resolve to the current investigation; source decks remain for earlier work.
+var REMOVES_LESSON_REDIRECTS = {"103": 101, "105": 101, "123": 104, "111": 108, "117": 108, "112": 109, "113": 107, "118": 139, "120": 122, "132": 126};
