@@ -2092,7 +2092,7 @@ var SLIDES_GCSE = {
         "In the notes box, name the six techniques you unlocked, and for each, write one real example you have actually seen online.",
         "Reflection: which technique do you think you are most likely to fall for — and what is one thing you will now check before you share?"
       ],
-      "callout": "Now connect it to this whole unit: every one of these six tactics can now be <em>automated by AI</em> — generated, personalised and amplified at a scale no human troll farm could reach (Lesson 121). Knowing the tricks from the inside is your inoculation.",
+      "callout": "Now connect it to this whole unit: every one of these six tactics can now be <em>automated by AI</em> — generated, personalised and amplified at a scale no human troll farm could reach (the “Misinformation & AI” lesson). Knowing the tricks from the inside is your inoculation.",
       "reveal": "<strong>The six tactics Bad News teaches</strong> (and what to watch for): <strong>1. Impersonation</strong> — fake accounts and lookalike websites posing as real people or outlets. <strong>2. Emotion</strong> — content engineered to trigger fear or outrage so you share before you think. <strong>3. Polarisation</strong> — driving two groups further apart to boost engagement. <strong>4. Conspiracy</strong> — stitching unrelated events into a hidden \"they don't want you to know\" narrative. <strong>5. Discrediting</strong> — attacking the messenger (especially fact-checkers and journalists) instead of the facts. <strong>6. Trolling</strong> — deliberately provoking a reaction to manufacture a story. Spot any of these and the SIFT reflex should fire: Stop, and check.",
       "sources": [
         {
@@ -2753,7 +2753,7 @@ var SLIDES_GCSE = {
       "bullets": [
         {
           "term": "Kenyan RLHF workers",
-          "def": "The TIME investigation you met in Lesson 124 ($1.32/hour to label disturbing content) matters here for a second reason: the people doing the labelling — and the conditions they work under — shape what the model learns to treat as acceptable."
+          "def": "The TIME investigation you met in the “Who Benefits from AI?” lesson ($1.32/hour to label disturbing content) matters here for a second reason: the people doing the labelling — and the conditions they work under — shape what the model learns to treat as acceptable."
         },
         {
           "term": "Content moderation",
@@ -3759,7 +3759,7 @@ var SLIDES_GCSE = {
       "brief": "Choose one real AI dilemma from this unit (bias, privacy, jobs, regulation, or a named case like COMPAS, Clearview or the Dutch childcare scandal). Write a <strong>300–500 word position paper</strong> that argues a clear view — and treats the other side fairly.",
       "steps": [
         "State the dilemma and your position in one sentence.",
-        "Defend it using at least TWO ethical frameworks from Lesson 129 (consequentialism, rights-based, fairness, human dignity, virtue).",
+        "Defend it using at least TWO ethical frameworks from the “AI Ethics in Action” lesson (consequentialism, rights-based, fairness, human dignity, virtue).",
         "Weigh who benefits and who is harmed or disadvantaged.",
         "State the strongest counter-argument to your view — honestly — and answer it."
       ],
@@ -4708,7 +4708,7 @@ var SLIDES_GCSE = {
           "def": "Everything the chatbot could get wrong, the agent can now get wrong <em>and act on</em>. The stakes of a hallucination rise sharply."
         }
       ],
-      "callout": "Remember Lesson 102? A chatbot is \"an autocomplete that got very good.\" An agent is \"an autocomplete that learned to push buttons.\" That is the whole shift in one line."
+      "callout": "Remember the “How Chatbots Work: Prediction and Evidence” lesson? A chatbot is \"an autocomplete that got very good.\" An agent is \"an autocomplete that learned to push buttons.\" That is the whole shift in one line."
     },
     {
       "type": "concept",
@@ -4851,7 +4851,7 @@ var SLIDES_GCSE = {
         },
         {
           "term": "3. Over-trust",
-          "def": "The agent is confident and fluent even when it is wrong — exactly the same issue as Lesson 102's hallucinations, but now the AI can act on the hallucination before you ever see it."
+          "def": "The agent is confident and fluent even when it is wrong — exactly the same issue as the “How Chatbots Work: Prediction and Evidence” lesson's hallucinations, but now the AI can act on the hallucination before you ever see it."
         }
       ],
       "callout": "All three of these risks have the same mitigation: <strong>keep the human in the loop at every irreversible step.</strong> Read the plan before it executes. Approve money before it moves. Reply-drafts are safe; send-for-me isn't.",
@@ -4974,7 +4974,7 @@ var SLIDES_GCSE = {
       "title": "Unit 3 Task — Prompt-Engineering Portfolio",
       "domain": "Create & Manage AI",
       "time": "~45–60 min",
-      "brief": "Show your prompting craft on a <strong>real task</strong>: submit one strong PTFC prompt, two iterations that genuinely improved it, and a critical evaluation of the final output using the four checks from Lesson 114.",
+      "brief": "Show your prompting craft on a <strong>real task</strong>: submit one strong PTFC prompt, two iterations that genuinely improved it, and a critical evaluation of the final output using the four checks from the “Evaluating AI Output: Data and Charts” lesson.",
       "steps": [
         "State the real task and write version 1 of your prompt (Persona · Task · Format · Context) with the output you got.",
         "Identify one weakness in the output, then show version 2 (and 3 if needed) and how the prompt change fixed it.",
@@ -5264,7 +5264,7 @@ var SLIDES_GCSE = {
         "State which kinds of task you will Automate, Augment and Avoid.",
         "Include one rule about verifying AI output, and one about declaring AI use.",
         "Add the single hardest case for your own rule — a task where you are genuinely unsure — and explain why.",
-        "Optional: compare your rule to your school's actual AI policy (it links back to the traps in Lesson 111)."
+        "Optional: compare your rule to your school's actual AI policy (it links back to the traps in the “Notebook: summarise, question and verify” lesson)."
       ],
       "reveal": "<strong>What makes a good rule:</strong> it is specific (names task types, not \"be sensible\"), it protects the learning and the voice that must stay yours, it requires verification, and it is honest about the grey areas. A rule with no hard cases is usually a rule you haven't thought hard enough about. Real policies wrestle with exactly the edge case you identified."
     },
@@ -5459,10 +5459,10 @@ var SLIDES_GCSE = {
       "steps": [
         "Pick one AI company or data centre and find what it publicly reports about its energy or water use (many publish sustainability reports).",
         "Find one number you can actually cite, and note what it leaves out (transparency gaps are common — Luccioni et al., 2025).",
-        "Map who benefits from the AI versus who bears the local environmental cost — this links directly to \"Who Benefits from AI?\" (Lesson 124).",
+        "Map who benefits from the AI versus who bears the local environmental cost — this links directly to \"Who Benefits from AI?\" (the “Who Benefits from AI?” lesson).",
         "Propose one policy or design change that would make the trade-off fairer."
       ],
-      "reveal": "<strong>What you'll discover:</strong> reporting is patchy and often omits inconvenient figures, the benefits and burdens frequently fall on different communities, and \"it depends how it's built and used\" turns out to be literally true. Connecting the footprint to who benefits and who pays (Lesson 124) is the heart of thinking about AI and society fairly."
+      "reveal": "<strong>What you'll discover:</strong> reporting is patchy and often omits inconvenient figures, the benefits and burdens frequently fall on different communities, and \"it depends how it's built and used\" turns out to be literally true. Connecting the footprint to who benefits and who pays (the “Who Benefits from AI?” lesson) is the heart of thinking about AI and society fairly."
     },
     {
       "type": "summary",
@@ -5736,7 +5736,7 @@ var SLIDES_GCSE = {
       "title": "How I'm Fighting Bias in Algorithms",
       "videoId": "UG_X_7g63rY",
       "credit": "Joy Buolamwini · TEDxBeaconStreet · 8 min",
-      "intro": "You watched this in Lesson 125 — rewatch even the first two minutes now through a different lens: not “is this biased?” but “how would you TEST for it?”. Joy Buolamwini, an MIT researcher, discovered that face-recognition systems couldn't detect her dark-skinned face until she put on a white mask. Her work (the \"Gender Shades\" study) measured exactly how unfairly these systems performed across demographics — and traced it back to the training data. As you watch, notice two Shape-AI ideas: (1) the failure came from <em>who was missing</em> in the data, and (2) she only proved it by <em>testing</em> across groups.",
+      "intro": "You watched this in the “Bias In, Bias Out” lesson — rewatch even the first two minutes now through a different lens: not “is this biased?” but “how would you TEST for it?”. Joy Buolamwini, an MIT researcher, discovered that face-recognition systems couldn't detect her dark-skinned face until she put on a white mask. Her work (the \"Gender Shades\" study) measured exactly how unfairly these systems performed across demographics — and traced it back to the training data. As you watch, notice two Shape-AI ideas: (1) the failure came from <em>who was missing</em> in the data, and (2) she only proved it by <em>testing</em> across groups.",
       "callout": "This is the difference between \"it works\" and \"it works for everyone\" — and the whole reason fairness has to be tested, not assumed."
     },
     {
@@ -5919,7 +5919,7 @@ var SLIDES_GCSE = {
         "Describe the test data you would need — and why diversity in that data matters.",
         "Identify one edge case you would deliberately throw at it, and what a failure there would reveal."
       ],
-      "reveal": "<strong>Marks of a strong design:</strong> you measured performance separately for different groups (not one overall score), you sourced deliberately diverse and representative test data, and you went looking for failure on the edges instead of admiring the average. That is the difference between an evaluation and a sales demo — and it is exactly the work that would have caught the Gender Shades gap before it shipped (see Lesson 125 for the bias this connects to)."
+      "reveal": "<strong>Marks of a strong design:</strong> you measured performance separately for different groups (not one overall score), you sourced deliberately diverse and representative test data, and you went looking for failure on the edges instead of admiring the average. That is the difference between an evaluation and a sales demo — and it is exactly the work that would have caught the Gender Shades gap before it shipped (see the “Bias In, Bias Out” lesson for the bias this connects to)."
     },
     {
       "type": "summary",
@@ -6197,8 +6197,8 @@ var SLIDES_GCSE = {
       "time": "~60 min",
       "brief": "Produce a <strong>one-page improvement brief</strong> for a real AI system (a recommender, a chatbot, autocorrect, a face-unlock, a study app). Move through the full Shape-AI process — interrogate, evaluate, improve, justify — as if advising the team that builds it.",
       "steps": [
-        "Interrogate: what is it built to do, and what does its model card (or its silence) tell you? (Lesson 138)",
-        "Evaluate: how would you test whether it works fairly, and for whom? Name one concrete fairness test. (Lesson 139)",
+        "Interrogate: what is it built to do, and what does its model card (or its silence) tell you? (the “Looking Inside the Black Box” lesson)",
+        "Evaluate: how would you test whether it works fairly, and for whom? Name one concrete fairness test. (the “Build and test a useful assistant” lesson)",
         "Improve: propose two specific changes — to the data, the design, the accessibility, or the safeguards.",
         "Justify: who benefits (including the curb-cut effect), and what is the real trade-off?"
       ],

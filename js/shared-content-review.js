@@ -1124,7 +1124,7 @@
       "title": "Unit 3 Task — Prompt-Engineering Portfolio",
       "domain": "Create & Manage AI",
       "time": "~45–60 min",
-      "brief": "Show your prompting craft on a <strong>real task</strong>: submit one strong PTFC prompt, two iterations that genuinely improved it, and a critical evaluation of the final output using the four checks from Lesson 114.",
+      "brief": "Show your prompting craft on a <strong>real task</strong>: submit one strong PTFC prompt, two iterations that genuinely improved it, and a critical evaluation of the final output using the four checks from the “Evaluating AI Output: Data and Charts” lesson.",
       "steps": [
         "State the real task and write version 1 of your prompt (Persona · Task · Format · Context) with the output you got.",
         "Identify one weakness in the output, then show version 2 (and 3 if needed) and how the prompt change fixed it.",

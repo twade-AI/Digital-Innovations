@@ -39,7 +39,7 @@ News rotation: `node scripts/update-news.mjs` fetches 11 public feeds daily at 0
 
 Curriculum consolidation browser check: run `node tests/removes-browser.cjs` with the same preview/Playwright settings. It checks every slide in Removes, Passport and the two project pathways, saved-work revisions, legacy links, project progress migration and offline reading. Results: `review/removes-consolidation-validation.json`.
 
-AEP uses 19 canonical Removes lessons plus 40 specialist lessons. `js/aep-curriculum.js` maps stable AEP slots to their shared content; `js/aep-shared-player.js` keeps AEP navigation and completion separate while sharing notes/evidence. Do not create duplicate decks for mapped lessons. `js/shared-content-review.js` applies corrections across all consumers. Earlier AEP work is retained in the portfolio.
+AEP uses 16 canonical Removes lessons plus 40 specialist lessons. `js/aep-curriculum.js` maps stable AEP slots to their shared content; `js/aep-shared-player.js` keeps AEP navigation and completion separate while sharing notes/evidence. Do not create duplicate decks for mapped lessons. `js/shared-content-review.js` applies corrections across all consumers. Earlier AEP work is retained in the portfolio.
 
 AEP checks: `node tests/aep-content.cjs`, `node tests/aep-browser.cjs` and `node tests/aep-shared-browser.cjs` (same browser settings). They cover 344 specialist slides and 194 shared slides, source parity, responsive fullscreen, navigation, progress separation, saved-work migration, exports and offline deep links. Results and crossover mapping are in `review/aep-refresh.html`.
 
