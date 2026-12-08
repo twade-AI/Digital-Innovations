@@ -1,0 +1,30 @@
+{
+  "lessons": 30,
+  "passport": 20,
+  "formats": 8,
+  "checks": 90,
+  "sweeps": [
+    {
+      "width": 1440,
+      "count": 181,
+      "overflow": []
+    },
+    {
+      "width": 390,
+      "count": 181,
+      "overflow": []
+    }
+  ],
+  "initialGate": true,
+  "investigationGate": true,
+  "keyboardGate": true,
+  "incorrectRetry": true,
+  "savedFirstAttempt": true,
+  "sharedEvidence": true,
+  "legacyRedirects": true,
+  "growthPhases": true,
+  "teacherPack": true,
+  "standalone": true,
+  "offline": true,
+  "errors": []
+}

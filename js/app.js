@@ -64,7 +64,7 @@ function saveRating(lessonId, value) {
 
 /* ── Persistence ───────────────────────────────── */
 function loadProgress() {
-  try { return new Set(JSON.parse(localStorage.getItem(STORAGE_KEY)) || []); }
+  try { var raw=JSON.parse(localStorage.getItem(STORAGE_KEY))||[];var allowed=new Set(UNITS.flatMap(u=>u.lessons.map(l=>l.id)));return new Set((Array.isArray(raw)?raw:[]).map(id=>(window.AEP_SLOT_REDIRECTS||{})[id]||id).filter(id=>allowed.has(id))); }
   catch { return new Set(); }
 }
 function saveProgress() {
@@ -383,6 +383,7 @@ function scrollToUnit(idx) {
 
 /* ── Lesson Toggle & Modal ─────────────────────── */
 function toggleLesson(id) {
+  if(AEP_SHARED_LESSONS[id]&&!completedLessons.has(id)){location.href=aepLessonURL(id,true);return false;}
   var wasComplete = completedLessons.has(id);
   if (wasComplete) completedLessons.delete(id);
   else completedLessons.add(id);
@@ -537,6 +538,7 @@ function renderResourceLinks(lesson) {
 
 function openLesson(id) {
   if(window.DI_SITE)DI_SITE.remember("aep",id);
+  if(window.AEP_SLOT_REDIRECTS&&AEP_SLOT_REDIRECTS[id]){location.href=aepLessonURL(AEP_SLOT_REDIRECTS[id]);return;}
   if(AEP_SHARED_LESSONS[id]){location.href=aepLessonURL(id,new URLSearchParams(location.search).get("evidence")==="1");return;}
   var found = findLesson(id);
   if (!found) return;
@@ -3477,7 +3479,7 @@ function renderNewsStaleness() {
 /* ── Onboarding Tour ──────────────────────────────── */
 var OB_STEPS = [
   { title: 'Welcome to AI and Digital Innovation! 👋', text: 'Four courses for pupils, parents and carers: <strong>Removes</strong>, <strong>AEP</strong>, <strong>AI Digital Passport</strong> and <strong>AI at Home</strong>. Find the route that fits you.' },
-  { title: 'Choose your course 📚', text: '<strong>Removes</strong> builds AI and study skills across 40 lessons. <strong>AEP</strong> goes deeper across 59 lessons. The <strong>AI Digital Passport</strong> is a focused 20-lesson selection from Removes.' },
+  { title: 'Choose your course 📚', text: '<strong>Removes</strong> builds AI and study skills across 30 lessons. <strong>AEP</strong> goes deeper across 56 lessons. The <strong>AI Digital Passport</strong> is a focused 20-lesson selection from Removes.' },
   { title: 'Learning for parents, too 💬', text: '<strong>AI at Home</strong> has 15 lessons for parents and carers, with on-screen scenarios, interactive checks and optional Gemini practice. No written assignments. Complete every lesson to unlock your personalised Haileybury certificate.' },
   { title: 'Learn at your own pace', text: 'Open any lesson, use the reading settings and return when you are ready. Progress is saved in this browser. Use <strong>Save or move my work</strong> to back it up before changing devices or clearing browser data.' },
   { title: 'Find your next step →', text: 'Explore all four courses on the homepage. You can also continue your current course or choose an additional Climate Innovation or Digital Productivity project.', cta: true },

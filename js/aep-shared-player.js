@@ -2,6 +2,7 @@
    Content/notes/evidence share canonical IDs; completion keeps the original AEP slot IDs. */
 function initAEPSharedPlayer() {
   var params=new URLSearchParams(location.search),slot=Number(params.get('aep'));
+  if(AEP_SLOT_REDIRECTS[slot]){location.replace(aepLessonURL(AEP_SLOT_REDIRECTS[slot]));return;}
   if(!AEP_SHARED_LESSONS[slot]||AEP_SHARED_LESSONS[slot]!==Number(params.get('lesson')))return;
   var canonical=GCSE_UNITS.flatMap(function(u){return u.lessons;}),reverse={};
   Object.keys(AEP_SHARED_LESSONS).forEach(function(id){reverse[AEP_SHARED_LESSONS[id]]=Number(id);});
@@ -10,7 +11,7 @@ function initAEPSharedPlayer() {
   function read(key,fallback){try{return JSON.parse(localStorage.getItem(key))||fallback;}catch(e){return fallback;}}
   GCSE_UNITS=UNITS.map(function(u){return Object.assign({},u,{lessons:u.lessons.map(function(l){return Object.assign({},l,canonical.find(function(c){return c.id===source(l.id);})||{},{id:source(l.id),icon:l.icon||'↗'});})});});
   GS_KEY='di_progress';GS_DATES_KEY='di_completion_dates';GS_XP_AWARDED_KEY='di_aep_shared_xp_v1';gsAwarded=gsLoadAwarded();
-  gsLoadProgress=function(){var saved=read(GS_KEY,[]);gsDone=new Set((Array.isArray(saved)?saved:[]).map(source));};
+  gsLoadProgress=function(){var saved=read(GS_KEY,[]);gsDone=new Set((Array.isArray(saved)?saved:[]).map(function(id){return source(AEP_SLOT_REDIRECTS[id]||id);}));};
   gsSaveProgress=function(){localStorage.setItem(GS_KEY,JSON.stringify(Array.from(gsDone).map(original)));};
   gsLoadDates=function(){var d=read(GS_DATES_KEY,{}),out={};Object.keys(d).forEach(function(id){out[source(Number(id))]=d[id];});return out;};
   gsSaveDates=function(d){var out={};Object.keys(d).forEach(function(id){out[original(Number(id))]=d[id];});localStorage.setItem(GS_DATES_KEY,JSON.stringify(out));};

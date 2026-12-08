@@ -304,11 +304,12 @@
   <link rel="stylesheet" href="css/editorial.css">
   <link rel="stylesheet" href="css/studio.css">
   <link rel="stylesheet" href="css/experience.css">
+  <link rel="stylesheet" href="css/removes-journey.css">
   <script src="js/course-catalog.js"></script>
   <script src="js/site-experience.js"></script>
 </head>
 <body data-track="removes">
-  <div id="offlineBanner" class="offline-banner" style="display:none" role="status">You are offline — all 40 lessons are available from cache</div>
+  <div id="offlineBanner" class="offline-banner" style="display:none" role="status">You are offline — all 30 lessons are available from cache</div>
 
   <div class="gs-shell">
     <div class="gs-header">
@@ -319,10 +320,11 @@
       <a class="btn btn-ghost btn-sm" href="portfolio.html?t=removes" style="margin-left:10px" title="Your notes, exit tickets and progress — save as PDF">📄 Portfolio</a>
     </div>
 
+    <p class="gs-course-tools"><a href="growth.html">My learning review · first attempts, fresh challenges and teacher feedback →</a></p>
     <div class="gs-progress-wrap">
       <div class="gs-progress-label">
         <span>Your progress</span>
-        <span id="gsProgressLabel">0 / 40 lessons</span>
+        <span id="gsProgressLabel">0 / 30 lessons</span>
       </div>
       <div class="gs-progress-track">
         <div class="gs-progress-fill" id="gsProgressFill" style="width:0%"></div>
@@ -332,7 +334,7 @@
     <div class="gs-complete" id="gsComplete">
       <div class="gs-complete-icon">🏆</div>
       <h2>Course Complete!</h2>
-      <p>You've completed all 40 lessons. You can now engage with, create with, manage and shape AI — clearly, critically, and responsibly.</p>
+      <p>You’ve completed the required learning activities in all 30 lessons. Review your evidence and test what you can explain in a fresh situation.</p>
       <div class="gs-cert-name-row">
         <label class="gs-cert-name-label" for="gsCertNameInput">Your name (for the certificate)</label>
         <input id="gsCertNameInput" class="gs-cert-name-input" type="text" placeholder="Enter your full name…" oninput="gsUpdateCertName(this.value)" maxlength="60">
@@ -352,7 +354,7 @@
         <div class="gs-cert-recipient" id="gsCertRecipient">—</div>
         <div class="gs-cert-course">has successfully completed the</div>
         <div class="gs-cert-title-main">AI and Digital Innovation — Removes</div>
-        <div class="gs-cert-detail">40 lessons · 7 units · Aligned to the OECD/EU AI Literacy Framework (Engage · Create · Manage · Shape)</div>
+        <div class="gs-cert-detail">30 lessons · 6 units · Aligned to the OECD/EU AI Literacy Framework (Engage · Create · Manage · Shape)</div>
         <div class="gs-cert-divider"></div>
         <div class="gs-cert-footer">
           <div><div class="gs-cert-date" id="gsCertDate"></div><div class="gs-cert-date-label">Date of completion</div></div>
@@ -366,7 +368,7 @@
     <div class="gs-hero" id="gsHero">
       <div class="gs-hero-badge">Removes · Works Offline</div>
       <h1>AI and Digital Innovation</h1>
-      <p class="gs-hero-sub">One course. 40 lessons. Start with the AI in your day, learn to use it well, then test and redesign it. Each lesson gives you something to make, check and explain.</p>
+      <p class="gs-hero-sub">One course. 30 lessons. Start with the AI in your day, learn to use it well, then test and redesign it. Each lesson gives you something to make, check and explain.</p>
       <div class="gs-hero-stats">
         <div class="gs-stat"><span class="gs-stat-num">40</span><span class="gs-stat-label">Lessons</span></div>
         <div class="gs-stat"><span class="gs-stat-num">7</span><span class="gs-stat-label">Units</span></div>
@@ -387,7 +389,7 @@
       <nav class="gs-unit-nav" aria-label="Jump to a unit">
         <a href="#gs-unit-1">1 · Foundations</a><a href="#gs-unit-2">2 · Learning</a><a href="#gs-unit-3">3 · Creating</a><a href="#gs-unit-4">4 · Trust</a><a href="#gs-unit-5">5 · Responsibility</a><a href="#gs-unit-6">6 · Shaping AI</a><a href="#gs-unit-7">7 · Your future</a>
       </nav>
-      <details class="gs-practical-resources"><summary>Project pathways and supporting materials</summary><p>The updated foundations, study and tools content is included in the 40 lessons above. Choose a separate project when you are ready to apply it.</p><a href="revised.html#gs-unit-1">Climate Innovation · 8 sessions →</a><a href="revised.html#gs-unit-2">Digital Literacy Project · 6 sessions →</a><a href="https://drive.google.com/drive/folders/1lJhS0YzC_CPSBw-jZCNugcDXvnWrsz8t" target="_blank" rel="noopener">Digital productivity materials ↗</a><a href="https://drive.google.com/drive/folders/1Q7QOyunTflICAwjQ0s9PwuHrEzbCIcPm" target="_blank" rel="noopener">Science project materials ↗</a></details>
+      <details class="gs-practical-resources"><summary>Project pathways and supporting materials</summary><p>The updated foundations, study and tools content is included in the 30 lessons above. Choose a separate project when you are ready to apply it.</p><a href="revised.html#gs-unit-1">Climate Innovation · 8 sessions →</a><a href="revised.html#gs-unit-2">Digital Literacy Project · 6 sessions →</a><a href="https://drive.google.com/drive/folders/1lJhS0YzC_CPSBw-jZCNugcDXvnWrsz8t" target="_blank" rel="noopener">Digital productivity materials ↗</a><a href="https://drive.google.com/drive/folders/1Q7QOyunTflICAwjQ0s9PwuHrEzbCIcPm" target="_blank" rel="noopener">Science project materials ↗</a></details>
     </section>
     <div class="gs-track" id="gsTrack"></div>
   </div>
@@ -435,6 +437,10 @@
   <script src="js/learning-evidence.js"></script>
   <script src="js/teaching-notes.js"></script>
   <script src="js/teaching-guidance.js"></script>
+  <script src="js/removes-practice.js"></script>
+  <script src="js/inquiry-content.js"></script>
+  <script src="js/inquiry.js"></script>
+  <script src="js/removes-journey.js"></script>
   <script src="js/tts.js" defer></script>
   <script src="js/aep-shared-player.js"></script>
   <script src="js/course-player.js"></script>
