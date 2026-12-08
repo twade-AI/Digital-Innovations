@@ -1,3 +1,4 @@
+const seedJourney=require('./journey-fixture.cjs');
 const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const BASE=process.env.COURSE_URL||'http://127.0.0.1:8000',ART=process.env.ARTIFACT_DIR||require('node:os').tmpdir();
@@ -9,12 +10,12 @@ const BASE=process.env.COURSE_URL||'http://127.0.0.1:8000',ART=process.env.ARTIF
  assert.equal(await p.locator('.gs-lesson').count(),40);
  const sweep=await p.evaluate(()=>{let count=0;for(const u of GCSE_UNITS)for(const l of u.lessons){gsOpenLesson(l.id);for(let i=0;i<gsSlides.length;i++){gsSlideIdx=i;gsRenderSlideInner();const text=document.querySelector('#gsSlideArea').textContent;if(!text.trim()||text.includes('[object Object]')||text.includes('Slide failed to render'))throw Error('Bad slide '+l.id+':'+i);count++;}if(gsSlides.at(-1).type!=='evidence')throw Error('Evidence missing '+l.id);}gsCloseLesson();return {lessons:GCSE_UNITS.flatMap(u=>u.lessons).length,slides:count};});
  await p.evaluate(()=>{localStorage.setItem('di_gcse_v1','[101]');localStorage.setItem('di_note_101_0','EARLIER SLIDE NOTE');localStorage.setItem('di_gcse_exit_101','EARLIER EXIT');localStorage.setItem('di_gcse_exit_101_r3','CURRENT EXIT');localStorage.setItem('di_revised_v1','[201,202,220,260]');localStorage.setItem('di_note_201_0','EARLIER REVISED NOTE');localStorage.setItem('di_evidence_v1_201',JSON.stringify({response:'EARLIER REVISED EVIDENCE'}));});
- await p.reload();await p.evaluate(()=>gsOpenLesson(101));assert.equal(await p.locator('#gsNotesTa').inputValue(),'');
- await p.waitForSelector('#gsModal .di-slide-canvas');await p.waitForFunction(()=>{const r=document.querySelector('#gsModal .modal-inner').getBoundingClientRect();return Math.abs(r.width-innerWidth)<1;});await p.locator('#gsNotesTa').fill('CURRENT SHARED NOTE');assert.equal(await p.locator('#gsNotesTa').inputValue(),'CURRENT SHARED NOTE');await p.waitForFunction(()=>localStorage.getItem('di_note_101_r3_0')==='CURRENT SHARED NOTE');
+ await p.reload();await p.evaluate(()=>gsOpenLesson(101));assert.equal(await p.evaluate(()=>DI_JOURNEY.read(101).draft),'');
+ await p.waitForSelector('#gsModal .di-slide-canvas');await p.waitForFunction(()=>{const r=document.querySelector('#gsModal .modal-inner').getBoundingClientRect();return Math.abs(r.width-innerWidth)<1;});await seedJourney(p,101,'CURRENT SHARED NOTE explains how a recommendation uses available signals.');
  assert.equal(await p.evaluate(()=>localStorage.getItem('di_note_101_0')),'EARLIER SLIDE NOTE');
  await p.goto(BASE+'/fluency.html');assert.equal(await p.evaluate(()=>FL_TRACK.length),20);
  const passport=await p.evaluate(()=>{let count=0;for(const l of FL_TRACK){flOpenLesson(l.id);if(!document.querySelector('#lvLessonTitle').textContent.includes(l.title))throw Error('Passport title '+l.id);for(let i=0;i<flCurrentSlides.length;i++){flCurrentSlideIdx=i;flRenderSlide();const text=document.querySelector('#slideArea').textContent;if(!text.trim()||text.includes('[object Object]'))throw Error('Passport slide '+l.id+':'+i);count++;}}flOpenLesson(101);return {lessons:FL_TRACK.length,slides:count};});
- assert.equal(await p.locator('#flNotesTa').inputValue(),'CURRENT SHARED NOTE');
+ assert((await p.evaluate(()=>DI_JOURNEY.read(101).draft)).includes('CURRENT SHARED NOTE'));
  await p.goto(BASE+'/portfolio.html?t=removes');const portfolio=await p.locator('#pfContent').textContent();
  for(const text of ['Earlier lesson version','EARLIER SLIDE NOTE','CURRENT SHARED NOTE','EARLIER EXIT','CURRENT EXIT'])assert(portfolio.includes(text),text);
  await p.goto(BASE+'/revised.html');assert.equal(await p.locator('.gs-lesson').count(),14);assert.equal(await p.evaluate(()=>gsDone.size),2);

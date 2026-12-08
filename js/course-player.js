@@ -49,6 +49,7 @@
   function gsLoadDates() { try { return JSON.parse(localStorage.getItem(GS_DATES_KEY)) || {}; } catch(e) { return {}; } }
   function gsSaveDates(d) { try { localStorage.setItem(GS_DATES_KEY, JSON.stringify(d)); } catch(e){} }
   function gsMarkDone(id) {
+    if (window.DI_JOURNEY && !DI_JOURNEY.complete(id)) return false;
     var wasDone = gsDone.has(id);
     gsDone.add(id);
     gsSaveProgress();
@@ -86,6 +87,7 @@
   function gsTodayStr() { return new Date().toISOString().slice(0,10); }
 
   function gsFindQuizSlide(lessonId) {
+    if(window.DI_JOURNEY&&DI_JOURNEY.active(lessonId))return DI_JOURNEY.review(lessonId);
     var slides = (typeof SLIDES_GCSE !== 'undefined' && SLIDES_GCSE[lessonId]) || [];
     var quizzes = [];
     for (var i = 0; i < slides.length; i++) {
@@ -306,8 +308,9 @@
     gsSlides = SLIDES_GCSE[id] || [];
     // Interactive-lab slides (js/labs.js) splice in without mutating the deck
     if (typeof DI_LABS_INJECT === 'function') gsSlides = DI_LABS_INJECT(id, gsSlides);
+    if (window.DI_JOURNEY) gsSlides = DI_JOURNEY.prepare(id, gsSlides);
     if (!gsSlides.length) return;
-    gsSlideIdx = 0;
+    gsSlideIdx = window.DI_JOURNEY ? DI_JOURNEY.resume(id, gsSlides) : 0;
     gsSession = { quizRight: 0, quizTotal: 0, streak: 0 };
     document.getElementById('gsUnitLabel').textContent = found.unit.title;
     document.getElementById('gsLessonTitle').textContent = found.lesson.title;
@@ -396,13 +399,18 @@
     }
     var area = document.getElementById('gsSlideArea');
     area.innerHTML = gsRenderSlideHTML(slide);
-    if(window.DI_TEACHING)DI_TEACHING.decorate(area,slide,gsCurrentId,gsSlideIdx);
-    var diagram=typeof SLIDE_VISUALS!=='undefined'?SLIDE_VISUALS[gsCurrentId+':'+gsSlideIdx]:null;if(diagram)area.insertAdjacentHTML('beforeend',diagram);
+    if(window.DI_TEACHING&&!slide.journey)DI_TEACHING.decorate(area,slide,gsCurrentId,gsSlideIdx);
+    var diagram=!slide.journey&&typeof SLIDE_VISUALS!=='undefined'?SLIDE_VISUALS[gsCurrentId+':'+gsSlideIdx]:null;if(diagram)area.insertAdjacentHTML('beforeend',diagram);
     if (window.diSlide && diSlide.resetScroll) diSlide.resetScroll(area); else area.scrollTop = 0;
     // Interactive lab widgets wire their events after DOM insertion
     if (slide && slide.type === 'widget' && typeof DI_LABS !== 'undefined' && DI_LABS[slide.widget]) {
       try { DI_LABS[slide.widget].init('gs-lab-' + slide.widget, slide.labData); }
       catch (e) { console.error('Lab init failed:', slide.widget, e); }
+    }
+    if (slide.journey && window.DI_JOURNEY) {
+      DI_JOURNEY.remember(gsCurrentId, slide);
+      DI_JOURNEY.bind(area, gsCurrentId, slide, gsSlides, {next:'gsNextBtn',dots:'gsDots'});
+      return;
     }
     // Notes textarea — wrap in try so a notes failure doesn't nuke
     // the whole slide render.
@@ -484,6 +492,11 @@
   }
 
   function gsNextSlide() {
+    if (window.DI_JOURNEY && DI_JOURNEY.active(gsCurrentId)) {
+      var target=DI_JOURNEY.destination(gsCurrentId,gsSlides,gsSlideIdx+1);
+      if (gsSlideIdx < gsSlides.length-1 && target <= gsSlideIdx) return;
+      if (gsSlideIdx === gsSlides.length-1 && !DI_JOURNEY.ready(gsCurrentId)) return;
+    }
     // Block forward progression on an unanswered quiz.
     var cur = gsSlides[gsSlideIdx];
     if (cur && cur.type === 'quiz') {
@@ -497,7 +510,7 @@
     if (gsSlideIdx === gsSlides.length-1) {
       try {
         var wasDone = gsDone.has(gsCurrentId);
-        if (!wasDone && gsMarkDone(gsCurrentId) === false) return;
+        if ((!wasDone || (window.DI_JOURNEY && DI_JOURNEY.active(gsCurrentId))) && gsMarkDone(gsCurrentId) === false) return;
         gsShowResults(wasDone);
       } catch (err) {
         console.error('[Removes] Failed to mark lesson complete:', err);
@@ -511,7 +524,7 @@
     gsRenderSlide();
   }
   function gsPrevSlide() { if(gsSlideIdx>0){gsSlideIdx--;gsRenderSlide();} }
-  function gsJumpSlide(i) { gsSlideIdx=i; gsRenderSlide(); }
+  function gsJumpSlide(i) { gsSlideIdx=window.DI_JOURNEY?DI_JOURNEY.destination(gsCurrentId,gsSlides,i):i; gsRenderSlide(); }
 
   /* These four used to be per-engine copies — now delegate to the
      shared helpers in js/slide-utils.js so Removes, Fluency (and
@@ -903,6 +916,7 @@
 
   function gsRenderSlideHTML(slide) {
     if (!slide) return '';
+    if (slide.journey && slide.type !== 'widget' && slide.type !== 'video') return DI_JOURNEY.render(slide);
     var type = slide.type || 'concept';
     var reveal = gsRevealHTML(slide);
     var sources = gsSourcesHTML(slide);
@@ -1027,8 +1041,8 @@
     /* Native form controls keep their arrow-key and select-popup behaviour. */
     var tag=(e.target.tagName||'').toLowerCase();
     var inInput=(tag==='input'||tag==='textarea'||tag==='select'||e.target.isContentEditable);
-    if(!inInput&&(e.key==='ArrowRight'||e.key==='ArrowDown'))gsNextSlide();
-    if(!inInput&&(e.key==='ArrowLeft'||e.key==='ArrowUp'))gsPrevSlide();
+    if(!inInput&&e.key==='ArrowRight')gsNextSlide();
+    if(!inInput&&e.key==='ArrowLeft')gsPrevSlide();
     if(e.key==='Escape'){
       if(tag==='select')return;
       if(window.diSlide&&window.diSlide.fullscreen.isActive())return;
@@ -1047,6 +1061,7 @@
   if(typeof initAEPSharedPlayer==='function')initAEPSharedPlayer();
   if(typeof initParentPlayer==='function')initParentPlayer();
   gsLoadProgress();
+  if(window.DI_JOURNEY){gsDone=DI_JOURNEY.reconcile(gsDone,GS_KEY);try{gsSaveProgress();}catch(e){/* Learning and downloads remain available if storage is blocked. */}}
   gsRenderTrack();
   gsUpdateProgress();
   gsRenderReviewPanel();
@@ -1055,7 +1070,7 @@
   var entryParams=new URLSearchParams(location.search),entryLesson=Number(entryParams.get('lesson'));
   if(GCSE_UNITS.some(function(u){return u.lessons.some(function(l){return l.id===entryLesson;});})){
     gsOpenLesson(entryLesson);
-    if(entryParams.get('evidence')==='1'){gsSlideIdx=gsSlides.findIndex(function(s){return s.type==='evidence';});if(gsSlideIdx<0)gsSlideIdx=0;gsRenderSlide();}
+    if(entryParams.get('evidence')==='1'){var evidenceIndex=gsSlides.findIndex(function(s){return s.type==='evidence';});gsJumpSlide(Math.max(0,evidenceIndex));}
   }
   initOffline();
   if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});

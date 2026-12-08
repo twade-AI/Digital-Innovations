@@ -3874,21 +3874,21 @@ LABS['calibration'] = {
    Order-of-magnitude energy costs — honest about uncertainty.
    ============================================================ */
 var EC_ITEMS = [
-  { e: '💬', t: 'Ask a chatbot one question', wh: 1, range: '0.3–3 Wh' },
-  { e: '🖼️', t: 'Generate one AI image', wh: 3, range: '0.5–6 Wh' },
-  { e: '🔎', t: 'One web search', wh: 0.3, range: '≈0.3 Wh' },
-  { e: '📺', t: 'Stream one minute of video', wh: 3, range: '1–4 Wh' },
-  { e: '🔋', t: 'Fully charge a phone', wh: 15, range: '≈15 Wh' },
-  { e: '🫖', t: 'Boil a full kettle', wh: 110, range: '≈100–150 Wh' }
+  { e: '💬', t: 'Short text request', wh: 1, range: 'Scenario: 1 Wh' },
+  { e: '🖼️', t: 'Image request', wh: 3, range: 'Scenario: 3 Wh' },
+  { e: '🔎', t: 'Web search', wh: 0.3, range: 'Scenario: 0.3 Wh' },
+  { e: '📺', t: 'Minute of video', wh: 3, range: 'Scenario: 3 Wh' },
+  { e: '🔋', t: 'Phone charge', wh: 15, range: 'Scenario: 15 Wh' },
+  { e: '🫖', t: 'Kettle boil', wh: 110, range: 'Scenario: 110 Wh' }
 ];
 LABS['energy-counter'] = {
-  title: 'The energy counter — what does a prompt actually cost?',
+  title: 'The energy counter — explore an illustrative scenario',
   tag: 'Environment',
-  blurb: 'Tap everyday digital actions and watch the energy add up — honestly. One prompt is small. A million people prompting is not. Scale is the real story.',
+  blurb: 'Explore how assumed per-action costs and user numbers affect a total. These are illustrative inputs, not measurements of your device or a current service.',
   html: function (uid) {
     return '' +
       '<div class="lab" id="' + uid + '">' +
-        '<div class="lab-pattern" id="' + uid + '-predict"><strong>Before you look at any numbers, commit to a guess:</strong> which uses more energy — asking a chatbot one question, or boiling one kettle?' +
+        '<div class="lab-pattern" id="' + uid + '-predict"><strong>For this scenario, assume 1 Wh for a short text request and 110 Wh for a kettle boil.</strong> How do those two assumed costs compare?' +
           '<span class="lab-btn-row" style="margin-top:8px">' +
           '<button class="lab-btn lab-btn-sm" data-ecp="prompt">The chatbot question</button>' +
           '<button class="lab-btn lab-btn-sm" data-ecp="same">About the same</button>' +
@@ -3907,7 +3907,7 @@ LABS['energy-counter'] = {
           '<button class="lab-btn lab-btn-sm" id="' + uid + '-scale">👥 What if a million people did this?</button>' +
           '<button class="lab-btn lab-btn-sm" id="' + uid + '-reset">↻ Reset</button>' +
         '</div>' +
-        '<p class="lab-note" id="' + uid + '-msg" aria-live="polite">Figures are rough mid-points of published estimates — real numbers vary by model, hardware and study. The order of magnitude is the point, not the decimal.</p>' +
+        '<p class="lab-note" id="' + uid + '-msg" aria-live="polite">These are scenario assumptions. Real costs depend on the model, workload, hardware and measurement boundary. Compare dated measurements under comparable conditions before making a claim about a service.</p>' +
       '</div>';
   },
   init: function (uid) {
@@ -3923,8 +3923,8 @@ LABS['energy-counter'] = {
       predicted = true;
       el(uid + '-predict').innerHTML = (k === 'kettle100'
           ? '✓ <strong>Spot on.</strong> '
-          : '<strong>Most people get this wrong — and it matters.</strong> ') +
-        'A kettle boil is ≈<strong>110 Wh</strong>; one chatbot question is ≈<strong>1 Wh</strong> — the kettle costs roughly <strong>100×</strong> more. So why does AI energy make headlines? Build a session below, then press the million-people button.';
+          : '<strong>Check the supplied numbers.</strong> ') +
+        'With these inputs, 110 ÷ 1 = <strong>110</strong>, roughly 100 times. This does not establish a fixed comparison for every AI request. Build a session, then explore how the total changes at a million users.';
     });
     el(uid).addEventListener('click', function (e) {
       var b = e.target.closest('.lab-ec-item');
@@ -3939,12 +3939,12 @@ LABS['energy-counter'] = {
       var homes = Math.round(mwh / 7.5); /* ≈7.5 kWh/day per UK home */
       el(uid + '-msg').innerHTML = 'If <strong>one million people</strong> did your session, that\'s ≈<strong>' +
         Math.round(mwh).toLocaleString() + ' kWh</strong> — roughly a day\'s electricity for <strong>' +
-        homes.toLocaleString() + ' UK homes</strong>. This is the honest shape of the problem: your single prompt is tiny (far less than one kettle), but AI\'s real bill is <strong>everyone\'s prompts, plus training, plus the water that cools the data centres</strong>. Individual guilt is the wrong lens; questions about scale, siting and energy sources are the right one.';
+        homes.toLocaleString() + ' homes at an assumed 7.5 kWh per home per day</strong>. Both comparisons depend on the scenario inputs. A real assessment should state its measurement boundary and consider training, infrastructure and energy sources. Water use is a separate measure; it is not calculated here.';
       labComplete('energy-counter');
     });
     el(uid + '-reset').addEventListener('click', function () {
       total = 0; render();
-      el(uid + '-msg').textContent = 'Figures are rough mid-points of published estimates — real numbers vary by model, hardware and study. The order of magnitude is the point, not the decimal.';
+      el(uid + '-msg').textContent = 'Scenario inputs, not universal measurements. Actual costs vary with model, workload, hardware and measurement boundary.';
     });
     render();
   }
@@ -4296,15 +4296,15 @@ window.DI_LABS_INJECT = function (id, slides) {
 /* Year-9 question pack for the AI Quest gates (Removes track). */
 var AQ_PACK_Y9 = [
   { question: 'What does a chatbot do with your message first?', options: ['Reads it like a person', 'Splits it into tokens', 'Searches Google'], correct: 1, explanation: 'It tokenises — the text becomes chunks called tokens before anything else happens.' },
-  { question: 'A chatbot picks its next word by choosing…', options: ['The most likely word to come next', 'The longest word', 'A word a human types in live'], correct: 0, explanation: 'It predicts the statistically likely next word — then repeats.' },
+  { question: 'A language model generates text using…', options: ['Predictions over possible next tokens', 'Only the longest available word', 'A human typing every answer live'], correct: 0, explanation: 'A token may be a word or part of one. Generation can sample from likely continuations rather than always select the top prediction.' },
   { question: 'A chatbot sounds very confident. That tells you…', options: ['The answer is true', 'Nothing about whether it\'s true', 'It searched the web'], correct: 1, explanation: 'Confidence is a writing style it learned — always check important claims.' },
-  { question: '"Training data" means…', options: ['The examples the model learned patterns from', 'The model\'s battery', 'Rules written by programmers'], correct: 0, explanation: 'Everything a model "knows" was distilled from its training examples.' },
+  { question: '"Training data" means…', options: ['The examples used to learn patterns during training', 'Every new message automatically stored in the parameters', 'Only information fetched from the web today'], correct: 0, explanation: 'Training adjusts parameters using examples. A response can also use supplied context or retrieved information without retraining the model.' },
   { question: 'An algorithm is…', options: ['A type of robot', 'Step-by-step instructions', 'A social media app'], correct: 1, explanation: 'A recipe of steps — AI\'s twist is that it learns some steps from data.' },
   { question: 'Why do keyword rules make a poor spam filter?', options: ['Keywords are too expensive', 'Spammers adapt and the rules break', 'Rules run too slowly'], correct: 1, explanation: 'FR33 beats "free" — hand-written rules are brittle; learned patterns generalise.' },
   { question: 'Which factors can contribute to AI bias?', options: ['Evil programmers', 'Data, labels, objectives and deployment choices', 'Old computers'], correct: 1, explanation: 'Unequal results can have several causes; a small toy model illustrates only one route.' },
   { question: 'A shocking post appears in your feed. Best first move?', options: ['Share it fast before it\'s deleted', 'Check it before sharing anything', 'Screenshot it to a group chat'], correct: 1, explanation: 'Every person who checks first deletes a whole branch of the spread.' },
   { question: 'A filter bubble happens because the algorithm…', options: ['Censors the news', 'Shows you more of whatever you tap', 'Picks posts at random'], correct: 1, explanation: 'Nobody censors anything — your taps train it, and it narrows.' },
-  { question: 'While you chat to a model, it is…', options: ['Learning everything about you', 'Frozen — running patterns it learned long ago', 'Asking a human for help'], correct: 1, explanation: 'Training stopped before you arrived; it\'s not learning from your chat.' },
+  { question: 'What normally changes when you add information to a prompt?', options: ['Every trained parameter immediately', 'The context used for this response', 'Every other user’s conversation'], correct: 1, explanation: 'Prompt context differs from parameter training. Product memory and later use of conversations depend on the service and its settings.' },
   { question: 'A "hallucination" is when AI…', options: ['Shows you pictures', 'Confidently makes something up', 'Refuses to answer'], correct: 1, explanation: 'Plausible-sounding, confidently wrong — which is why you verify.' },
   { question: 'A strong prompt usually includes…', options: ['ALL CAPS', 'A role, a clear task, a format and your context', 'The word "please" ten times'], correct: 1, explanation: 'Persona, Task, Format, Context — the PTFC framework.' },
   { question: 'AI helps revision most when it…', options: ['Writes your essay for you', 'Quizzes you and makes you think first', 'Summarises so you never read the topic'], correct: 1, explanation: 'Testing yourself builds memory; outsourcing the thinking builds nothing.' },
@@ -4367,16 +4367,16 @@ var AQ_PACK_Y9 = [
   add(102, [
     { type: 'widget', widget: 'next-word',
       title: 'Be the algorithm — predict the next word',
-      intro: 'A chatbot is a next-word predictor. Don\'t take our word for it — be one.',
-      callout: 'That\'s the entire mechanism: predict, append, repeat. It also explains why chatbots confidently make things up — a likely-sounding next word is not the same as a true one.' },
+      intro: 'Try a word-level simulation of next-token prediction. Real tokens can be words or parts of words.',
+      callout: 'This models one part of text generation. Outputs can be sampled from likely continuations; they need not always use the single most likely token. Chatbot products can also use retrieval, memory and tools. A plausible continuation still needs checking.' },
     { type: 'widget', widget: 'pipeline',
       title: 'From training to answer — the whole journey',
       intro: 'Nine steps take a mountain of text to the answer on your screen. Step through them.',
-      callout: 'Remember the freeze: when you chat to a model, it is not learning from you — it\'s running the same prediction maths on patterns it distilled long ago.' },
+      callout: 'A prompt normally changes the context for a response, not the trained parameters. Product memory, retrieved information and later training are separate mechanisms; check the service settings and policy.' },
     { type: 'widget', widget: 'cosine-compass',
       title: 'The maths inside — and you already know it',
-      intro: 'How does it judge which words mean similar things? With the cosine — the CAH in SOHCAHTOA.',
-      callout: 'Frontier AI, running on the trigonometry in your maths lessons. "Similarity" is literally an angle between two lists of numbers.' }
+      intro: 'An optional maths exploration: cosine similarity compares the directions of numerical vectors.',
+      callout: 'Cosine similarity is one way to compare representations. This small model does not show the whole process by which a language model generates an answer.' }
   ]);
   add(105, [
     { type: 'widget', widget: 'chinese-room',
@@ -4493,9 +4493,9 @@ var AQ_PACK_Y9 = [
   ]);
   add(137, [
     { type: 'widget', widget: 'energy-counter',
-      title: 'The energy counter — what a prompt actually costs',
-      intro: 'Tap everyday actions, watch the meter — then scale to a million users and see the real shape of the problem.',
-      callout: 'One prompt is tiny; a kettle dwarfs it. But a billion prompts a day, plus training, plus cooling water, is industrial. Individual guilt is the wrong lens — scale, siting and energy sources are the right questions.' }
+      title: 'The energy counter — assumptions and scale',
+      intro: 'Use the stated scenario inputs to explore totals. This is a calculation model, not a live measurement of AI services.',
+      callout: 'Changing the workload or the per-request assumption changes the comparison. State those assumptions and the measurement boundary before drawing a conclusion.' }
   ]);
 
   /* ── Removes: Unit 6 · Shaping AI ── */

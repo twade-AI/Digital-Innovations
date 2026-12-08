@@ -1,0 +1,35 @@
+name: Check learning progression
+on:
+  pull_request:
+    paths:
+      - 'js/**'
+      - 'tests/**'
+      - 'fluency.html'
+      - 'removes.html'
+      - 'css/**'
+      - 'tools/build-fluency-standalone.mjs'
+      - 'export/ai-fluency-track.html'
+      - '.github/workflows/check-learning.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  learning:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Check progression, evidence and shared curricula
+        run: |
+          node tests/removes-journey.cjs
+          node tests/removes-consolidation.cjs
+          node tests/learning-evidence.cjs
+          node tests/learning-quality.cjs
+          node tests/teaching-guidance.cjs
+          node tests/aep-content.cjs
+      - name: Check the downloadable Passport matches its source
+        run: |
+          node tools/build-fluency-standalone.mjs
+          git diff --exit-code -- export/ai-fluency-track.html

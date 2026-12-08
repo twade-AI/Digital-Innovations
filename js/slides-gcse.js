@@ -92,15 +92,15 @@ var GCSE_UNITS = [
         "title": "Quizzing yourself with AI",
         "icon": "🧪",
         "time": "~30–40 min",
-        "desc": "Before reading, write what you remember about checking a summary. Then use the memory-lab source to build a quiz.",
+        "desc": "You scored 10/10. Can you explain an answer? Build, test and improve a quiz that makes you think.",
         "revision": "r3"
       },
       {
         "id": 110,
-        "title": "Exam technique with AI",
+        "title": "Better answers with AI feedback",
         "icon": "✏️",
         "time": "~30–40 min",
-        "desc": "A fictional school is testing a second lunch serving point. Should it make the change permanent?",
+        "desc": "Would you trust a robot headteacher? Use questions and feedback to test your reasoning, then make your own verdict.",
         "revision": "r3"
       },
       {
@@ -780,7 +780,7 @@ var SLIDES_GCSE = {
     {
       "type": "hook",
       "title": "Quizzing yourself with AI",
-      "body": "Before reading, write what you remember about checking a summary. Then use the memory-lab source to build a quiz."
+      "body": "You scored 10/10. Can you explain an answer? Build, test and improve a quiz that makes you think."
     },
     {
       "type": "concept",
@@ -840,7 +840,7 @@ var SLIDES_GCSE = {
     {
       "type": "hook",
       "title": "Exam technique with AI",
-      "body": "A fictional school is testing a second lunch serving point. Should it make the change permanent?"
+      "body": "Would you trust a robot headteacher? Use questions and feedback to test your reasoning, then make your own verdict."
     },
     {
       "type": "concept",
@@ -6058,7 +6058,7 @@ var SLIDES_GCSE = {
       "bullets": [
         {
           "term": "Fix the data",
-          "def": "Add the missing groups, languages or examples so the system works for more people. The Gender Shades fix was better, more balanced data."
+          "def": "Investigate whether missing groups, languages or examples contribute to the problem. Test whether a data change improves relevant group results; more data alone does not guarantee a fix."
         },
         {
           "term": "Add human checkpoints",
@@ -6081,27 +6081,27 @@ var SLIDES_GCSE = {
     {
       "type": "widget",
       "widget": "classify",
-      "title": "Real Improvement or False Fix?",
-      "intro": "An AI tool has been found to work unfairly for some groups. For each proposed response, decide whether it genuinely improves the system or is a false fix that only looks like action.",
+      "title": "A Change to Test or a Distraction?",
+      "intro": "An AI tool has unequal results for some groups. Which responses could address the problem and need testing, and which do not address the stated issue?",
       "categories": [
-        "✅ Real improvement",
-        "❌ False fix"
+        "Change worth testing",
+        "Does not address the issue"
       ],
       "items": [
         {
           "text": "Add more diverse, representative examples to the training data",
           "correct": 0,
-          "why": "Real. Data decides behaviour — adding the missing groups is exactly the fix that closed the Gender Shades gap."
+          "why": "Worth testing if representation contributes to the error. Compare relevant group results on fresh cases before claiming the gap has closed."
         },
         {
           "text": "Put a human decision-maker on every high-stakes flag the AI makes",
           "correct": 0,
-          "why": "Real. A human checkpoint at the moment that matters means the model suggests and a person decides — catching errors before they harm someone."
+          "why": "Worth testing. Reviewers need the information, time and authority to catch and correct errors. A human checkpoint is not an automatic guarantee."
         },
         {
           "text": "Let users flag bad outputs so the system can be corrected over time",
           "correct": 0,
-          "why": "Real. A feedback loop means failures get caught and fixed rather than repeating silently."
+          "why": "Worth testing. Reports need a process for investigation, repair and checking the result; collecting feedback alone does not fix failures."
         },
         {
           "text": "Add a line to the marketing saying \"we take fairness seriously\"",
@@ -6119,7 +6119,7 @@ var SLIDES_GCSE = {
           "why": "False fix — and worse, it removes the transparency that lets anyone hold the system to account. Hiding a problem is the opposite of fixing it."
         }
       ],
-      "callout": "Real improvements change what the system does — better data, human checkpoints, feedback loops, transparency. False fixes change how it looks. A shaper can tell the difference."
+      "callout": "Choose a change that addresses the identified problem, then test it. Data changes, human review and feedback processes need evidence before you can call them successful improvements."
     },
     {
       "type": "activity",
@@ -6174,7 +6174,7 @@ var SLIDES_GCSE = {
         },
         {
           "term": "More diverse training data",
-          "def": "Added so a system works for an under-served group; makes the system more accurate for everyone."
+          "def": "May address an under-served group’s needs. Check group results and trade-offs rather than assuming every user benefits."
         },
         {
           "term": "The lesson for shapers",

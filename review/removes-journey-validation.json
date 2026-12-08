@@ -1,0 +1,31 @@
+{
+  "coreLessons": 40,
+  "checks": 120,
+  "sweeps": [
+    {
+      "width": 1440,
+      "count": 240,
+      "overflow": []
+    },
+    {
+      "width": 390,
+      "count": 240,
+      "overflow": []
+    }
+  ],
+  "deepLinkGate": true,
+  "keyboardGate": true,
+  "dotGate": true,
+  "completionGate": true,
+  "incorrectRetry": true,
+  "draftRequired": true,
+  "exactResume": true,
+  "firstAttemptRetained": true,
+  "xpOnce": true,
+  "passport": true,
+  "aep": true,
+  "portfolio": true,
+  "standalone": true,
+  "offline": true,
+  "errors": []
+}

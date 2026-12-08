@@ -62,13 +62,13 @@ var DI_COURSES = {
       {
         "id": 109,
         "title": "Quizzing yourself with AI",
-        "desc": "Before reading, write what you remember about checking a summary. Then use the memory-lab source to build a quiz.",
+        "desc": "You scored 10/10. Can you explain an answer? Build, test and improve a quiz that makes you think.",
         "unit": "Unit 2: AI for Study & Revision"
       },
       {
         "id": 110,
-        "title": "Exam technique with AI",
-        "desc": "A fictional school is testing a second lunch serving point. Should it make the change permanent?",
+        "title": "Better answers with AI feedback",
+        "desc": "Would you trust a robot headteacher? Use questions and feedback to test your reasoning, then make your own verdict.",
         "unit": "Unit 2: AI for Study & Revision"
       },
       {
@@ -297,7 +297,7 @@ var DI_COURSES = {
       {
         "id": 109,
         "title": "Quizzing yourself with AI",
-        "desc": "Before reading, write what you remember about checking a summary. Then use the memory-lab source to build a quiz.",
+        "desc": "You scored 10/10. Can you explain an answer? Build, test and improve a quiz that makes you think.",
         "unit": ""
       },
       {

@@ -106,7 +106,7 @@ html = replaceOnce(html, '<link rel="icon" href="icon.svg" type="image/svg+xml">
   '<link rel="icon" href="' + iconURI + '" type="image/svg+xml">', 'favicon');
 
 // Stylesheets → inline <style> blocks (same order)
-for (const css of ['css/style.css', 'css/lesson.css', 'css/brand.css', 'css/labs.css', 'css/wow.css', 'css/editorial.css', 'css/studio.css']) {
+for (const css of ['css/style.css', 'css/lesson.css', 'css/brand.css', 'css/labs.css', 'css/wow.css', 'css/editorial.css', 'css/studio.css', 'css/removes-journey.css']) {
   html = replaceOnce(html, '<link rel="stylesheet" href="' + css + '">',
     '<style>\n/* ── inlined: ' + css + ' ── */\n' + read(css) + '\n</style>', css);
 }
@@ -156,7 +156,7 @@ html = replaceOnce(html,
 
 html = replaceOnce(html, '<script src="js/learning-updates.js"></script>', '<script>\n' + read('js/learning-updates.js') + '\n</script>', 'learning updates');
 
-for (const file of ['js/shared-content-review.js','js/feedback-cases.js','js/project-source-packs.js','js/learning-feedback.js','js/studio-visuals.js','js/evidence-tasks.js','js/learning-evidence.js','js/teaching-notes.js','js/teaching-guidance.js']) html = replaceOnce(html, '<script src="'+file+'"></script>', '<script>\n'+read(file)+'\n</script>', file);
+for (const file of ['js/shared-content-review.js','js/feedback-cases.js','js/project-source-packs.js','js/learning-feedback.js','js/studio-visuals.js','js/evidence-tasks.js','js/learning-evidence.js','js/teaching-notes.js','js/teaching-guidance.js','js/removes-practice.js','js/removes-journey.js']) html = replaceOnce(html, '<script src="'+file+'"></script>', '<script>\n'+read(file)+'\n</script>', file);
 
 // No service worker in the standalone bundle
 html = replaceOnce(html,
