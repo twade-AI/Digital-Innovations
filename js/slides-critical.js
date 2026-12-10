@@ -9,7 +9,7 @@ var SLIDES_CRITICAL = {
     {
       "type": "concept",
       "title": "Style is not proof of authorship",
-      "body": "Generic phrasing, polished grammar or unusual punctuation cannot establish who wrote a text. Detector performance depends on the tool, task and material; errors can harm real people.",
+      "body": "To investigate authorship, look at drafts, sources and the writer’s explanation. Style can change for many reasons, and detectors make mistakes. Follow a fair process before reaching a conclusion.",
       "bullets": [
         "Do not use a detector score as proof on its own.",
         "Look at the task instructions, process evidence and the writer’s explanation.",

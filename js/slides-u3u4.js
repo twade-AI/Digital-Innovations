@@ -140,7 +140,7 @@ var SLIDES_U3U4 = {
     {
       "type": "concept",
       "title": "Fairness needs a process",
-      "body": "A school policy should be read alongside current assessment, data-protection and safeguarding requirements. A detector score alone does not establish misconduct.",
+      "body": "Read the policy alongside current assessment, data-protection and safeguarding requirements. For a concern about authorship, follow the school’s process and examine the work and the pupil’s account; detector scores can be wrong.",
       "bullets": [
         "Ask what evidence a concern rests on and how a pupil can respond.",
         "Define proportionate record-keeping and access to records.",

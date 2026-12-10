@@ -11,8 +11,8 @@ PARENT_LESSONS.push(
   "slides": [
     {
       "type": "hook",
-      "title": "Would this actually work?",
-      "body": "You ask AI to plan a family games afternoon. Seconds later, you have a neatly organised answer. Then you try to set it up: there are too few counters, the timings run over and it needs equipment you do not have.<br><br>Let’s work through that problem. You will give Gemini a clear brief, check its plan and ask for a specific improvement.",
+      "title": "Let’s make a plan you could actually use",
+      "body": "<p>You ask AI to plan a family games afternoon. Seconds later, a neatly organised answer appears. Then you look more closely: there are too few counters, the timings run over and the game needs equipment you don’t have.</p><p>Let’s improve it. You’ll give Gemini a clear brief, check the plan and ask for a specific change. Keep the lesson beside Gemini in another tab, or use the worked responses here.</p>",
       "callout": "Open Gemini alongside the lesson, or work with the supplied responses. The questions are answered on screen."
     },
     {
@@ -153,7 +153,12 @@ PARENT_LESSONS.push(
     {
       "type": "parent-design-lab",
       "title": "A fresh brief: choose, test and improve",
-      "sources": [{"label": "Activity inspiration: Vanderbilt University’s public course outline", "url": "https://www.coursera.org/learn/generative-ai-for-kids/"}]
+      "sources": [
+        {
+          "label": "Activity inspiration: Vanderbilt University’s public course outline",
+          "url": "https://www.coursera.org/learn/generative-ai-for-kids/"
+        }
+      ]
     },
     {
       "type": "concept",
@@ -169,7 +174,7 @@ PARENT_LESSONS.push(
           "def": "Locate the relevant source independently. If you cannot establish the fact, treat it as unverified and keep it out of the confirmed plan."
         }
       ],
-      "callout": "Check quantities with the supplied facts; check changing real-world details with a relevant current source; judge suitability with the people involved.",
+      "callout": "Use the brief and your calculation for quantities. Use the library’s current information for opening hours. Talk with the participants about what would suit them.",
       "sources": [
         {
           "label": "Google: sources and related links in Gemini",
@@ -207,7 +212,7 @@ PARENT_LESSONS.push(
         "Think of one decision arithmetic cannot settle, then reveal the comparison."
       ],
       "revealLabel": "Check your independent answer",
-      "reveal": "Five people and ten counters per table: 3 × 5 = 15 and 3 × 10 = 30. Two counters each also works. Arithmetic alone cannot establish enjoyment, appropriate difficulty or accessibility. The four-role rotation in the earlier plan would need adapting for five people."
+      "reveal": "Five people and ten counters at each table: 3 × 5 = 15 and 3 × 10 = 30. Giving everyone two counters also works. Now consider the people taking part: would the difficulty and pace suit them, and could everyone join in? Adapt the earlier four-role rotation for five people so each person has a useful part."
     },
     {
       "type": "summary",
@@ -291,14 +296,14 @@ PARENT_LESSONS.push(
   "slides": [
     {
       "type": "hook",
-      "title": "“I understand it when it explains it.” What happens next?",
-      "body": "Your child reads an explanation and says, “That makes sense.” A few minutes later, a similar question leaves them stuck.<br><br>Today you will try that experience yourself: attempt a short problem, use an AI hint and then tackle a changed question with the explanation closed. Notice which part of the help lets you take the next step.",
+      "title": "Try being the learner",
+      "body": "<p>You read an explanation and think, “That makes sense.” Then a slightly different question leaves you wondering where to begin. Trying the next step yourself is what reveals the help you need.</p><p>Today you’ll attempt a short problem, ask for an AI hint and tackle a fresh example with the explanation closed. Notice which question helps you move forward. That experience will give you something practical to bring to a homework conversation.</p>",
       "callout": "Answer silently or aloud, and keep the access support you normally use. The aim is to do the thinking yourself."
     },
     {
       "type": "concept",
       "title": "A study coach leaves you a job to do",
-      "body": "A <strong>study coach</strong> uses questions, hints and feedback to help someone make progress. A useful hint directs attention to the next step and leaves the learner to take it. Judge the AI response by what it asks you to do.",
+      "body": "<p>A <strong>study coach</strong> helps someone make progress through questions, hints and feedback. A useful hint draws attention to the next step and gives the learner time to take it.</p><p>As you try the activity, notice what each reply asks you to do. Does it help you see the relationship between the numbers? Can you explain the step afterwards? Those questions will help you judge the coaching.</p>",
       "bullets": [
         {
           "term": "Useful support",
@@ -571,15 +576,15 @@ PARENT_LESSONS.push(
   "slides": [
     {
       "type": "hook",
-      "title": "It has a citation. What does that establish?",
-      "body": "An answer says the club starts at 16:00 and points to a document. That sounds reassuring, until you notice a later correction saying 16:30.<br><br>A <strong>citation</strong> points you towards supporting material. It gives you something to inspect; it does not make the answer automatically right. Today you will check two claims and one question the documents cannot settle.",
+      "title": "Follow the answer back to its source",
+      "body": "<p>An answer says the club starts at 16:00 and points to a document. Open the source pack and you find a correction: the new time is 16:30.</p><p>A citation gives you a route back to the material behind an answer. In this workshop, you’ll follow that route, check two claims and identify a question the documents leave open. Work in Gemini Notebook beside the lesson, or use the complete source pack here.</p>",
       "callout": "Read the source cards, follow the claims back to the text and make your choices on screen."
     },
     {
       "type": "concept",
       "title": "Meet Gemini Notebook",
       "body": "<strong>Gemini Notebook, formerly NotebookLM,</strong> is Google’s tool for working with source material. A <strong>source</strong> is a document or other material you ask it to use. Open the standalone tool at <a href=\"https://notebook.google.com/\" target=\"_blank\" rel=\"noopener\">notebook.google.com</a>.<br><br>You select the sources, ask a question and inspect the passages cited in the answer. We will practise with two short club notices.",
-      "callout": "The useful habit is moving between the answer and the original source. A source itself can be incomplete, outdated or mistaken.",
+      "callout": "Move between the answer and the source. Check what the source says, when it was written and whether it answers your question.",
       "sources": [
         {
           "label": "Google: NotebookLM becomes Gemini Notebook",
@@ -727,7 +732,7 @@ PARENT_LESSONS.push(
       "body": "<strong>Current opening time: 16:30.</strong> Source B says, “The club now opens at 16:30” and explicitly corrects A’s earlier time.<br><br><strong>Wooden pieces: 12 per group.</strong> Source B says, “Each group can still use 12 wooden pieces”; A agrees.<br><br><strong>Meeting date: unknown from these sources.</strong> The issue dates belong to the notices. Both texts say the meeting date is not specified.",
       "callout": "The date is still missing. For a real meeting, ask the organiser through a known contact route before making plans.",
       "revealLabel": "Why not always trust the newest document?",
-      "reveal": "B explicitly corrects the same club notice. That connection is what matters. A later date alone does not establish that a document changes an earlier one; check that it addresses the same event and fact."
+      "reveal": "Source B explicitly corrects the opening time for the same club notice. That is why its 16:30 time replaces 16:00. When comparing documents, check what the newer one actually changes; its date alone is not enough."
     },
     {
       "type": "scenario",
@@ -759,7 +764,7 @@ PARENT_LESSONS.push(
         "Compare your judgement with the explanation below."
       ],
       "revealLabel": "Check your independent answer",
-      "reveal": "Sixty is the total stock, not the allowance per group. The allowance remains 12. Sixty can supply five full allocations because 60 ÷ 12 = 5, but the sources do not say five groups will attend. Source C explicitly preserves the allowance and leaves the meeting date unresolved."
+      "reveal": "The cupboard holds 60 pieces, and each group still has an allowance of 12. Divide 60 by 12 to find five full allocations. That tells you how many allocations the stock can supply; attendance needs a separate record. The meeting date also remains unconfirmed."
     },
     {
       "type": "summary",
@@ -843,14 +848,14 @@ PARENT_LESSONS.push(
   "slides": [
     {
       "type": "hook",
-      "title": "A folder full of resources is not the same as learning",
-      "body": "You have made a quiz, a set of flashcards and an audio summary. What does your child do with them?<br><br>In this workshop you will choose one resource, check it against the source and then use it to learn something. Our invented game rules give us a small set of facts to work with—and a few mistakes to catch.",
+      "title": "Make a resource, then put it to work",
+      "body": "<p>You’ve made a quiz, a set of flashcards and an audio summary. Choose one and ask what your child will do with it. That decision turns a collection of resources into a useful study session.</p><p>In this workshop, you’ll check a resource against the source and use it to learn something. Our invented game rules give you a small set of facts, a few mistakes to catch and a fresh challenge to try.</p>",
       "callout": "Generate one resource or use the supplied quiz. Then try the on-screen checks."
     },
     {
       "type": "concept",
       "title": "Choose a format for a reason",
-      "body": "A study resource should give the learner a useful job. Decide what that job is before choosing a button.",
+      "body": "<p>Choose the job you want the resource to do. A quiz asks someone to retrieve an answer; a map helps them explore connections; an audio explanation gives them another way to encounter an idea.</p><p>After using any format, give the learner something to explain or try. That will tell you which part to revisit and make the next study session more focused.</p>",
       "bullets": [
         {
           "term": "Flashcards",

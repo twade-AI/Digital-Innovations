@@ -182,7 +182,7 @@ var SLIDES_ADVANCED = {
         "It proves every source is trustworthy."
       ],
       "correct": 1,
-      "explanation": "Grounding improves the opportunity to inspect evidence; it is not a guarantee."
+      "explanation": "Grounding connects the answer to source material. Open the cited passage and check whether it supports the claim."
     },
     {
       "type": "summary",
@@ -379,7 +379,7 @@ var SLIDES_ADVANCED = {
         "Record ownership or licence evidence, intended use and unresolved questions.",
         "Make the strongest argument for and against one disputed use.",
         "Identify the further evidence each argument needs.",
-        "Write a cautious conclusion that states jurisdiction and date rather than predicting a lawsuit."
+        "State the use, jurisdiction, relevant date and permission question in your conclusion. Identify the authoritative guidance needed for a real decision."
       ]
     },
     {
@@ -534,7 +534,7 @@ var SLIDES_ADVANCED = {
       "bullets": [
         "Record the version and settings where available.",
         "Use tasks with independently checkable answers.",
-        "A displayed explanation is not necessarily a complete or faithful internal trace."
+        "Treat a displayed explanation as text to check, rather than a direct view of every internal computation."
       ],
       "sources": [
         {

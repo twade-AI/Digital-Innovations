@@ -9,7 +9,7 @@ var SLIDES_U5U6 = {
     {
       "type": "concept",
       "title": "Make a claim you can demonstrate",
-      "body": "Your capstone should address a defined need, produce a prototype, test it and explain its limits. A paper simulation is a valid way to investigate design, but cannot establish software reliability.",
+      "body": "Choose a clear need, build a prototype and use testing to improve it. Paper simulations help you explore layout and instructions; working software needs its own reliability tests.",
       "bullets": [
         "Keep a brief, contribution record, prototype, test log and reflection.",
         "Choose a scope that allows a complete small journey.",
@@ -411,7 +411,7 @@ var SLIDES_U5U6 = {
         "Actual model accuracy."
       ],
       "correct": 1,
-      "explanation": "A simulation is useful evidence about a limited question, not proof of all system behaviour."
+      "explanation": "Use the simulation to explain the part of the design you investigated, then identify the working-system test that should follow."
     },
     {
       "type": "summary",

@@ -13,8 +13,8 @@ PARENT_LESSONS.push(
   "slides": [
     {
       "type": "hook",
-      "title": "It sounds like your child. Is that enough?",
-      "body": "A voice message arrives: “My phone is broken. I need you to pay for a taxi. Use this link. Please hurry.” The voice sounds familiar and the message mentions a real trip. You want to help, and the urgency makes it difficult to pause.<br><br>Start with the request. Before paying, contact your child or the trip organiser through a number you already trust. That check works even when you cannot tell whether the voice is genuine. In this lesson, you will practise the decisions that follow: how to verify the request, what to do if nobody answers and where to turn if you have already paid.",
+      "title": "A familiar voice asks for urgent help",
+      "body": "<p>A voice message arrives: “My phone is broken. I need you to pay for a taxi. Use this link. Please hurry.” It sounds like your child and mentions a real trip. Of course you want to help.</p><p>Keep that intention and add a separate check. Contact your child or the organiser through a number you already trust before paying. You’ll practise what to do when someone answers, when nobody answers and when a payment has already been made.</p>",
       "callout": "Pause, check through a trusted route, then decide. Allow about 20 minutes."
     },
     {
@@ -26,7 +26,7 @@ PARENT_LESSONS.push(
     {
       "type": "concept",
       "title": "Why familiarity is not verification",
-      "body": "Scammers can imitate a voice, copy a logo or make a message appear to come from a familiar number. Details about a trip or a relative may already be visible online. None of these proves who is contacting you.<br><br>Separate <strong>recognising a detail</strong> from <strong>confirming a request</strong>. Asking the sender another familiar question keeps you inside the same conversation. Contacting the person through a number you already held, or the school through its established portal, creates a separate check.<br><br>Urgency makes checking feel unkind. You can take the possible problem seriously while pausing a payment. Never share a password, one-time code or remote access because an unexpected caller asks.",
+      "body": "<p>A familiar voice, logo or detail can make a message convincing. Scammers can copy these, so check the request through a separate route.</p><p>Use a number you already held or the school’s established portal. Asking the sender another familiar question keeps you in the same conversation; contacting the person independently gives you a fresh check.</p><p>You can take the concern seriously while pausing a payment. Try: “I want to help. I’m going to check through the number I already have.” Keep passwords, one-time codes and remote access private when an unexpected caller asks for them.</p>",
       "callout": "A calm response is: “I want to help. I am going to check through the contact route I already have.”",
       "sources": [
         {
@@ -217,8 +217,8 @@ PARENT_LESSONS.push(
   "slides": [
     {
       "type": "hook",
-      "title": "A brilliant poster. A few awkward questions.",
-      "body": "Imagine a school club preparing a poster for its repair café. Someone suggests uploading an artist’s illustration to an AI tool, adding a pupil’s face and using the slogan “Anyone can fix anything — just ask AI”.<br><br>Would you publish it? Work through four questions: whose permission is needed, whose contribution should be credited, who can use the invitation and whether the message accurately describes the event. You will choose changes that make the poster clearer and more welcoming.",
+      "title": "Make a poster you would be happy to publish",
+      "body": "<p>A school club is preparing a repair-café poster. Someone suggests using an artist’s illustration, adding a pupil’s face and promising that anyone can fix anything with AI.</p><p>Let’s work through the choices together. Whose permission is needed? What should be credited? Can everyone use the invitation? Does it describe the event accurately? You’ll choose changes that make the poster clear, welcoming and ready for the organiser to review.</p>",
       "callout": "Dignity and care means considering who is affected, including people who did not choose to take part."
     },
     {
@@ -243,12 +243,12 @@ PARENT_LESSONS.push(
           "def": "What does the audience need, and is this an appropriate way to provide it?"
         }
       ],
-      "callout": "A “yes” to one question does not settle the other three."
+      "callout": "Check all four: permission, credit, access and accurate information. Each helps you make a different part of the decision."
     },
     {
       "type": "concept",
-      "title": "Credit is not the same as permission",
-      "body": "Copyright can protect original illustrations, photographs, music and writing without a copyright symbol. Finding an image online does not mean it is available for any use. A <strong>licence</strong> states permitted uses and conditions; a <strong>credit</strong> identifies a contributor. Naming the artist does not automatically give permission to upload, adapt or publish their work.<br><br>Check the particular action you propose. Permission to print an illustration on a poster may not cover uploading it to an AI tool or distributing the source file. A school’s publication rules and agreement to use someone’s image are separate questions. If the permission does not cover your plan, seek clarification or choose original material that you have the right to use.",
+      "title": "Check permission and give credit",
+      "body": "<p>Copyright can protect original images, music and writing without a copyright symbol. A <strong>licence</strong> explains the uses the owner permits and the conditions attached. A <strong>credit</strong> names the contributor. Check the licence first, then give the required credit.</p><p>Be specific about the action you are planning. Printing an unchanged illustration, uploading it to an AI tool and publishing an adapted version are different uses. Check the school’s publication rules and permission to use a person’s likeness too. If the rights do not cover your plan, ask for permission or choose original or suitably licensed material.</p>",
       "sources": [
         {
           "label": "Intellectual Property Office: how copyright protects work",
@@ -423,9 +423,9 @@ PARENT_LESSONS.push(
   "slides": [
     {
       "type": "hook",
-      "title": "“It understands me.” What would you say next?",
-      "body": "Imagine a teenager, Alex, saying: “I like talking to the bot because it never gets bored of me.” You are concerned, and you want Alex to keep talking to you.<br><br>Begin by finding out what the conversation offers. Then help Alex understand what the tool can and cannot provide. This lesson follows that conversation through: the appeal of a personal reply, the effect of reminders, a workable boundary and a trusted person to turn to.",
-      "callout": "Take the feeling seriously. Ask what helps, notice the effects and keep human support within reach."
+      "title": "Keep the conversation open",
+      "body": "<p>A young person says an AI companion understands them and wants them to return. Start by listening to what they value about the conversation. That gives you a way to discuss the product’s messages, its use of personal information and its place alongside people in their life.</p><p>We’ll use fictional examples to explore a calm response, practical boundaries and when to involve human support. You can complete every activity through the examples here.</p>",
+      "callout": "Listen first, discuss the product’s behaviour and agree a practical next step. Use trusted human support when a concern needs more help."
     },
     {
       "type": "concept",
@@ -609,8 +609,8 @@ PARENT_LESSONS.push(
   "slides": [
     {
       "type": "hook",
-      "title": "Does a prediction deserve to decide a subject choice?",
-      "body": "Consider this example: an advert claims, “AI will replace every designer by 2030. Book our course now to protect your child’s future.” Your child enjoys art and design. How much weight should that advert carry?<br><br>Start by checking what its evidence supports. Then look at something your child can explore: judging a design, improving it and explaining the choice. You will test the claim, compare two community notices and consider how to make the learning accessible.",
+      "title": "Help your child explore what comes next",
+      "body": "<p>One headline promises new opportunities; another predicts that whole careers will disappear. Bring the conversation back to your child’s interests and the work people actually do.</p><p>In this lesson, you’ll examine a career claim, try a small design task and explore how support can keep the important thinking with the learner. The aim is to leave with a useful next step your child can try and discuss.</p>",
       "callout": "Human judgement first: ask what the evidence supports before letting a confident forecast narrow someone’s choices."
     },
     {
@@ -689,8 +689,8 @@ PARENT_LESSONS.push(
     },
     {
       "type": "concept",
-      "title": "Independence does not mean removing support",
-      "body": "A learner can express an independent decision through speech, typing, a diagram or another agreed method. Text-to-speech, clear formatting and support with organisation can help them show what they understand. Keep approved assistive technology available.<br><br>Match the support to the learning goal. If the task is to compare evidence, accessible reading support can leave that judgement with the learner. If the task practises a particular reading skill, the teacher may choose different support. Ask about the task and the pupil’s agreed arrangements so the important thinking remains theirs.",
+      "title": "Keep the thinking accessible",
+      "body": "<p>Your child can explain an independent decision through speech, typing, a diagram or another agreed method. Text-to-speech, clear formatting and help with organisation can make that possible. Keep approved assistive technology available.</p><p>Match the support to the learning goal. If the task is to compare evidence, accessible reading support can leave that judgement with the learner. A task practising a particular reading skill can need different arrangements. Check with the teacher or SENCO so the support gives your child access to the thinking they are learning to do.</p>",
       "sources": [
         {
           "label": "UNICEF: inclusion and accessibility in child-centred AI",
@@ -742,7 +742,7 @@ PARENT_LESSONS.push(
         "The demonstration tells us nothing worth considering."
       ],
       "correct": 1,
-      "explanation": "A task demonstration is relevant but limited evidence. Investigate the other responsibilities, adoption, quality and context before drawing conclusions about occupations or advising a child’s choices.",
+      "explanation": "The demonstration shows how the tool performed that task. Explore the role’s other responsibilities, compare current workplace evidence and use careers guidance to discuss the next learning step with your child.",
       "title": "Check your understanding"
     },
     {
@@ -823,8 +823,8 @@ PARENT_LESSONS.push(
   "slides": [
     {
       "type": "hook",
-      "title": "What will you actually do differently?",
-      "body": "You have explored AI, checked its work and practised ways to support learning. Bring those ideas together in a playbook for the moments that come up at home: a homework question, an urgent message or a new feature someone wants to try.<br><br>Read the short example, choose responses to three situations and decide which habit would be useful first. Keep asking: what should happen next, and why? The aim is to make a sound decision when the situation changes.",
+      "title": "Choose the habits you want to take home",
+      "body": "<p>You’ve explored AI, checked its work and practised ways to support learning. Now bring those ideas into the moments that arise at home: a homework question, an urgent message or a new feature someone wants to try.</p><p>Use the example playbook, choose responses to the scenarios and decide which habit you would try first. There’s no written assignment. The decisions you make on screen will help you turn the course into conversations and routines that fit your family.</p>",
       "callout": "Allow about 20 minutes. Read the playbook, work through the cases and complete the final checks."
     },
     {
@@ -859,7 +859,7 @@ PARENT_LESSONS.push(
     {
       "type": "concept",
       "title": "A short worked playbook",
-      "body": "<strong>Purpose:</strong> use permitted AI for a useful learning task; use paper or discussion when simpler.<br><strong>Learning:</strong> try first, use permitted help, then explain a new example with agreed access support.<br><strong>Permission:</strong> check year-group, tool/account and task rules; ask the teacher when unclear. Qualification rules take precedence.<br><strong>Honesty:</strong> explain AI help and keep any required records; credit does not create permission.<br><strong>Privacy:</strong> keep sensitive information out and check rights before uploading.<br><strong>Verify:</strong> inspect important sources; confirm unusual requests through known contacts.<br><strong>People:</strong> ask about the effect on sleep and relationships; identify trusted human support.<br><strong>Review:</strong> try one routine this week and discuss what helped on Sunday.",
+      "body": "<p><strong>Purpose:</strong> choose a tool because it helps with a clear learning task.</p><p><strong>Learning:</strong> try first, use permitted help, then explain a fresh example with agreed access support.</p><p><strong>Permission:</strong> check the year group, school-approved account and task instructions. Qualification rules take precedence.</p><p><strong>Honesty:</strong> explain the AI contribution and keep the records the task requires.</p><p><strong>Privacy:</strong> use only the information needed and check rights before uploading material.</p><p><strong>Checking:</strong> open important sources and confirm unusual requests through known contacts.</p><p><strong>People:</strong> notice effects on sleep and relationships, and know whom to ask for human support.</p><p><strong>Review:</strong> try one routine this week and discuss what helped at the weekend.</p>",
       "callout": "Keep the playbook practical: a clear decision and a next step. School instructions and qualification rules remain the starting point for assessed work."
     },
     {

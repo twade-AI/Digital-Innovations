@@ -5,7 +5,7 @@
  var patches={
   "119": {
     "1": {
-      "body": "Synthetic media can imitate a person’s face or voice. The required input and quality vary by system and conditions. A convincing appearance does not establish that a recording is authentic.",
+      "body": "Synthetic media can imitate a person’s face or voice. The result depends on the tool and material available. When a recording matters to a decision, check its source and context as well as its appearance.",
       "sources": [
         {
           "label": "NIST: Generative AI risk profile",
@@ -54,7 +54,7 @@
       "callout": "Treat these classifications as starting hypotheses. A task involving judgement can still be partly automated; a routine task may be difficult in an unfamiliar setting."
     },
     "4": {
-      "body": "Employers’ surveys describe reported expectations, not a guaranteed ranking of future skills. Technical understanding, communication and domain knowledge can all matter. Investigate the actual requirements of a route you might pursue.",
+      "body": "Employers’ surveys tell you what the respondents expect. Use them alongside current role descriptions to explore the technical knowledge, communication and subject understanding a route requires.",
       "callout": ""
     },
     "5": {
@@ -98,7 +98,7 @@
     "2": {
       "type": "concept",
       "title": "Feeling supported and being understood are different claims",
-      "body": "People can experience real comfort from a conversational product. That experience does not establish that the system has feelings, professional judgement or responsibility for the user.",
+      "body": "People can find comfort in a responsive conversation. Take that experience seriously while checking what the product offers. Human care and professional advice bring responsibilities beyond generating a sympathetic reply.",
       "bullets": [
         "Respect the user’s experience without attributing unverified mental states to the system.",
         "Examine notifications, memory, emotional language and incentives.",
@@ -260,7 +260,7 @@
         },
         {
           "text": "Check the official route and withhold judgement.",
-          "outcome": "This addresses the missing authority and context. Absence of confirmation is a reason not to act, not proof of fabrication."
+          "outcome": "This checks the request with someone responsible for it. Keep the action paused until you have confirmation, and leave the question of fabrication open."
         },
         {
           "text": "Declare it fake because the mouth looks odd.",
@@ -364,7 +364,7 @@
       "bullets": [
         "Notice when familiarity is doing the work of evidence.",
         "Trace independent sources rather than counting reposts.",
-        "Emotion is a cue to pause, not proof that a claim is false."
+        "Notice the emotional reaction, pause and check the claim against its source."
       ]
     },
     {
@@ -375,9 +375,9 @@
         "Draw the routes back to their original sources.",
         "Count independent sources relevant to the exact “doubles memory” claim.",
         "Explain why D may be useful without supporting that precise claim.",
-        "Write a cautious version of the headline."
+        "Write a headline that tells the reader what the evidence shows."
       ],
-      "reveal": "A, B and C share one origin. D is independent but does not establish the stated outcome. None of this establishes that the app doubles memory."
+      "reveal": "A, B and C all repeat the same original claim. D adds an independent test of enjoyment. To report a memory improvement, you would need a study that measures memory."
     },
     {
       "type": "scenario",
@@ -484,7 +484,7 @@
     {
       "type": "concept",
       "title": "Learn a tactic, then test it",
-      "body": "Research on psychological inoculation has found improvements in recognising manipulation in specific studies. It does not establish that prebunking always beats correction, or that recognising a tactic guarantees accurate judgement.",
+      "body": "Psychological inoculation introduces a manipulation tactic so people can recognise it later. Studies have found improvements in recognition under particular conditions. Look at what each study tested, then combine recognition with checking the actual claim and source.",
       "bullets": [
         "Practise noticing false dilemmas, impersonation and emotional manipulation.",
         "Then investigate the actual claim.",
@@ -508,7 +508,7 @@
         "Write a supported statement and an unanswered question.",
         "Explain what a stronger study would need."
       ],
-      "reveal": "The source concerns a small vocabulary test and a practice comparison. It does not establish doubled memory, a lasting benefit, an app effect or an effect for all pupils."
+      "reveal": "Report the small vocabulary test and the practice comparison the source describes. A claim about lasting memory, this app or all pupils needs a study that measures that outcome with the relevant group."
     },
     {
       "type": "scenario",
@@ -844,7 +844,7 @@
     {
       "type": "concept",
       "title": "An experience can feel meaningful",
-      "body": "A user may feel supported by a conversation. That feeling does not establish mutual understanding, care or a reliable source of advice. Systems and users vary.",
+      "body": "Ask what the person finds supportive about the conversation. Then examine the advice, the product’s promises and how it fits alongside support from people in their life.",
       "bullets": [
         "Distinguish the person’s experience from a claim about the system.",
         "Examine design and incentives without dismissing the user.",
