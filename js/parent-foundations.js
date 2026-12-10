@@ -11,8 +11,8 @@ PARENT_LESSONS.push(
   "slides": [
     {
       "type": "hook",
-      "title": "“Everyone is using it.” Where do you start?",
-      "body": "<p>A teenager asks a chatbot to explain a science idea. A music app suggests another track. A convincing image appears in a group chat. Each raises a different question about how AI shapes what we learn, choose and believe.</p><p>Start by identifying the job the technology is doing. Then ask what the young person is trying to achieve and where their own judgement comes in. You will practise those conversations through the examples in this lesson.</p>",
+      "title": "AI in everyday family life",
+      "body": "<p>A teenager asks a chatbot to explain a science idea. A music app suggests another track. A convincing image appears in a group chat. These are familiar moments, and each gives us a useful way into understanding AI.</p><p>We’ll start with what the technology is doing and what your child wants to achieve. Then you’ll try a model-testing activity and practise the conversations that help a young person make thoughtful choices.</p>",
       "callout": "Allow around 30 minutes. Compare the fictional feeds, try the model-testing simulation and use the on-screen feedback to check your reasoning."
     },
     {
@@ -30,16 +30,26 @@ PARENT_LESSONS.push(
     {
       "type": "concept",
       "title": "Training data: which examples did the model see?",
-      "body": "<p>During <strong>training</strong>, a model learns patterns from examples. Those examples are its <strong>training data</strong>. An image classifier can learn to label a picture as an apple or a tomato. The examples selected for training influence the patterns it learns.</p><p>Imagine a collection containing red apples and red tomatoes, with different shapes and sizes, but no green apples or yellow tomatoes. The model might learn useful shape cues, rely on a misleading cue, or combine several features. We cannot tell exactly how it will behave just by looking at the list of examples.</p><p>The next activity lets you predict, inspect a simulated result and decide how to investigate. You will choose examples for further training and keep separate pictures for testing. A <strong>test set</strong> is held back from training so it can check how the revised model handles examples it has not learned from.</p>",
-      "callout": "Look for gaps in the examples, then test whether they affect performance. Missing examples are a reason to investigate, not proof of a particular error.",
-      "sources": [{"label": "Experience AI: Bias in, bias out", "url": "https://experience-ai.org/en/units/understanding-ai-11-14/lessons/15"}]
+      "body": "<p>During <strong>training</strong>, a model learns patterns from examples. Those examples are its <strong>training data</strong>. An image classifier learns to connect features in a picture with a label, such as apple or tomato.</p><p>Imagine its examples contain red apples and red tomatoes but no green apples or yellow tomatoes. Colour could become a misleading clue. To investigate, show the model separate pictures and look at which features seem to influence its choices.</p><p>The next activity lets you predict a result, inspect a simulation and choose how to improve the training examples. Keep some pictures aside as a <strong>test set</strong>. They give you a fresh check of how the revised model performs.</p>",
+      "callout": "Choose examples that help you investigate a gap, then test the revised model with pictures kept separate from training.",
+      "sources": [
+        {
+          "label": "Experience AI: Bias in, bias out",
+          "url": "https://experience-ai.org/en/units/understanding-ai-11-14/lessons/15"
+        }
+      ]
     },
     {
       "type": "parent-model-lab",
       "title": "Predict, test and improve a model",
       "lessonId": 301,
       "labId": "fruit",
-      "sources": [{"label": "Activity inspiration: Experience AI’s classifier lesson", "url": "https://experience-ai.org/en/units/understanding-ai-11-14/lessons/15"}]
+      "sources": [
+        {
+          "label": "Activity inspiration: Experience AI’s classifier lesson",
+          "url": "https://experience-ai.org/en/units/understanding-ai-11-14/lessons/15"
+        }
+      ]
     },
     {
       "type": "concept",
@@ -75,7 +85,7 @@ PARENT_LESSONS.push(
       "type": "concept",
       "title": "Who is choosing what appears next?",
       "familyActivity": "family-feed",
-      "body": "<p>Sam opens a fictional video app and sees Screen 1. Sam then watches two football clips to the end and replays a goal. Later, Screen 2 appears. Compare the two feeds: what has become more prominent, and what has disappeared?</p><div style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px\"><section class=\"slide-callout\"><h3>Screen 1 · A mixed feed</h3><ol><li>Football: a last-minute goal</li><li>Science: why soap makes bubbles</li><li>Music: build a beat</li><li>Cooking: three sandwich ideas</li><li>Art: sketch a moving figure</li><li>Comedy: a pet with perfect timing</li></ol></section><section class=\"slide-callout\"><h3>Screen 2 · Later recommendations</h3><ol><li>Football: five great saves</li><li>Football: learn a footwork move</li><li>Football: a match-day reaction</li><li>Science: the shape of a bubble</li><li>Football: a transfer rumour</li><li>Football: another last-minute goal</li></ol></section></div><p>Watch time, replays, likes and searches are possible recommendation signals. These screens show a changing pattern, not the workings of a real platform’s algorithm. More football might suit Sam’s interests while crowding out music, art and other discoveries.</p>",
+      "body": "<p>Sam opens a fictional video app and sees Screen 1. Sam then watches two football clips to the end and replays a goal. Later, Screen 2 appears. Compare the two feeds: what has become more prominent, and what has disappeared?</p><div style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px\"><section class=\"slide-callout\"><h3>Screen 1 · A mixed feed</h3><ol><li>Football: a last-minute goal</li><li>Science: why soap makes bubbles</li><li>Music: build a beat</li><li>Cooking: three sandwich ideas</li><li>Art: sketch a moving figure</li><li>Comedy: a pet with perfect timing</li></ol></section><section class=\"slide-callout\"><h3>Screen 2 · Later recommendations</h3><ol><li>Football: five great saves</li><li>Football: learn a footwork move</li><li>Football: a match-day reaction</li><li>Science: the shape of a bubble</li><li>Football: a transfer rumour</li><li>Football: another last-minute goal</li></ol></section></div><p>Watch time, replays, likes and searches can all inform recommendations. In this fictional example, football has crowded out other topics. Ask what Sam enjoys about the new feed and what Sam would like to discover next. That opens a useful conversation about choosing deliberately.</p>",
       "callout": "Take five minutes to compare the feeds and choose a deliberate next step. Keep both Sam’s interests and the service’s interests in view.",
       "sources": [
         {
@@ -238,8 +248,8 @@ PARENT_LESSONS.push(
   "slides": [
     {
       "type": "hook",
-      "title": "It sounds certain. Is it?",
-      "body": "<p>A chatbot gives a precise time, a sensible explanation and a neat list of sources. It feels reassuring. The next question is whether those sources support what the answer says.</p><p>In this lesson, take one claim that matters, read the relevant passage and decide what it establishes. You will use the source cards provided, then practise correcting an answer that goes beyond its evidence.</p>",
+      "title": "A confident answer. Let’s check it.",
+      "body": "<p>A chatbot gives you a precise time, a clear explanation and three references. It looks reassuring. Open one of those references and you have a much better way to judge the answer: compare the claim with the passage it points to.</p><p>In this lesson, you’ll check a small set of source cards, spot a sentence that says too much and put it right. It’s a useful habit to practise alongside your child.</p>",
       "callout": "Allow around 15 minutes. Read each source closely before choosing your verdict."
     },
     {
@@ -305,13 +315,13 @@ PARENT_LESSONS.push(
     {
       "type": "concept",
       "title": "Check more carefully when the consequence matters",
-      "body": "<p>Begin with claims that affect a decision: a deadline, a cost, a quotation, a safety instruction or the main evidence for an argument. Give these claims more attention than incidental wording. The consequences help you decide how far to check.</p><p>Ask the pupil: “Which claim are you relying on here? Let’s open that source and find the passage.” Let them explain the connection, then inspect it together. They practise the checking, and you can see how they reached their conclusion.</p><p>This is Haileybury’s <strong>Human judgement first</strong> in action. When the evidence falls short, narrow the claim, leave it out or ask someone qualified to clarify it.</p>",
+      "body": "<p>Start with the claims that affect a decision: a deadline, a cost, a quotation or the main evidence for an argument. These deserve a closer check than incidental wording.</p><p>Try asking: “Which claim are you relying on? Let’s open the source and find the passage.” Give your child time to explain the connection, then inspect it together. You can see how they reached the answer and help them identify the next check.</p><p>This is Haileybury’s <strong>Human judgement first</strong> in practice. If the source leaves a gap, decide together whether to adjust the claim, leave it out or ask the person responsible for the information.</p>",
       "callout": "Be clear about what you know, what you have checked and what still needs an answer."
     },
     {
       "type": "concept",
       "title": "Choose a source that can answer the question",
-      "body": "<p>Choose a source with responsibility for the question. For a school deadline, use the current school instruction. For a qualification rule, check the relevant awarding body and school guidance. Take a health concern to an appropriate professional.</p><p>Then check the date, author, scope and exact passage. An official page can still refer to another country, course or year. For a disputed or consequential claim, compare suitable independent evidence. Agreement between two chatbots is a reason to investigate the underlying sources, not confirmation that the claim is true.</p>",
+      "body": "<p>Choose a source that can answer the particular question. Use the current school instruction for a school deadline, the awarding body and school guidance for a qualification rule, and an appropriate professional for a health concern.</p><p>Check the date and scope as well as the author. An official page can describe another country, course or year. For a disputed or consequential claim, compare independent evidence. If two chatbots agree, follow their answers back to the sources they rely on and inspect those.</p>",
       "callout": "The pupil remains responsible for checking the claims they use and explaining where the evidence comes from."
     },
     {
@@ -349,8 +359,8 @@ PARENT_LESSONS.push(
     {
       "type": "concept",
       "title": "Inside the Removes course: a convincing voice",
-      "body": "<p>Removes lesson 119 asks pupils to examine a fictional sports-club voice note. It sounds like the organiser and requests an urgent payment to changed bank details, with a request to keep it quiet.</p><p><strong>The teaching aim</strong> is to choose a safe way to verify both the recording and the action requested. <strong>AI’s role in the example</strong> is the possibility of a synthetic voice imitating someone familiar. The task examines that capability; pupils are not asked to clone a person’s voice.</p><p><strong>The pupil’s decision</strong> is what evidence would justify acting. They work out how to confirm the request through a previously trusted contact route, while pausing the payment. This puts the source-checking question into a real decision: does a convincing presentation establish the claim or the person’s authority?</p>",
-      "callout": "Ask: “What would you need to check before acting, and why would that source answer the question?”",
+      "body": "<p>In the Removes course, pupils investigate a sports-club voice note asking for urgent payment to changed bank details. It sounds like the organiser and asks them to keep the request quiet.</p><p>Pupils decide how to check both the message and the requested payment. They practise contacting the organiser through a route they already trust while pausing the payment. This makes the checking habit concrete: identify the request, find an independent source and decide what evidence would justify acting.</p>",
+      "callout": "Ask: “Who would you contact to check this, and why would you trust that route?”",
       "sources": [
         {
           "label": "Explore Removes lesson 119: verify a suspicious recording",
@@ -441,14 +451,14 @@ PARENT_LESSONS.push(
   "slides": [
     {
       "type": "hook",
-      "title": "Before you click “upload”",
-      "body": "<p>A parent wants revision advice and considers uploading a child’s school report. The document explains the difficulties, but it also carries personal information about the pupil and other people.</p><p>Before uploading, check the account, the information being sent and who can see the result. We will work through those decisions using an invented learning brief, ready for the practical lessons.</p>",
+      "title": "Before you upload, choose what the tool needs",
+      "body": "<p>You want useful revision advice for your child. A school report seems like an obvious starting point, but it contains information about people that an AI tool does not need for this practice.</p><p>We’ll turn that request into a short, fictional learning brief. Along the way, you’ll check the account, choose which information belongs in the prompt and decide who should be able to see the result.</p>",
       "callout": "Allow around 25 minutes, including the privacy-card sort and the prompt choice. Use the examples to decide what belongs in a request and what should stay out."
     },
     {
       "type": "concept",
       "title": "Check whose account you are using",
-      "body": "<p>An adult’s personal account, a child’s account and a school-managed account can have different access, settings and protections. Check age eligibility, location, account type and school administration before using a feature with a pupil.</p><p>For the live practicals in this course, use your own eligible adult account with the supplied fictional material. The complete worked examples provide another route through the same learning. Pupil schoolwork must follow the school-approved arrangements; sharing your adult login does not provide that permission.</p>",
+      "body": "<p>Begin by checking whose account you are using. An adult’s personal account, a child’s account and a school-managed account can offer different features and protections. Age eligibility, location and school settings all affect access.</p><p>Use your own eligible adult account with the fictional material for this course’s practicals, or follow the complete worked examples on screen. For your child’s schoolwork, use the school-approved account and the teacher’s instructions. Keep the adult practice account for your own learning.</p>",
       "sources": [
         {
           "label": "Google: Gemini sign-in requirements",
@@ -691,8 +701,8 @@ PARENT_LESSONS.push(
   "slides": [
     {
       "type": "hook",
-      "title": "“I’m stuck.” It is tempting to finish it.",
-      "body": "<p>It is late. A teenager has spent ten minutes on a question and wants to paste it into a chatbot. A complete answer would finish the question. You would still need to find out what the learner understands.</p><p>Your next question matters. Work out where the learner is stuck, choose help that moves them forward and check what they can do afterwards. We will practise that sequence using a short maths example.</p>",
+      "title": "When your child says, “I’m stuck”",
+      "body": "<p>It is late, your child has spent ten minutes on a question and a complete AI answer is one click away. This is a good moment to find out which part is causing the difficulty.</p><p>Start with what they already understand. Then choose a question, example or hint that helps them take the next step. We’ll practise that conversation with a short maths example and see how to check whether the help worked.</p>",
       "callout": "Allow around 20 minutes. Compare two reasonable forms of help, then choose the next step that fits the learner’s difficulty."
     },
     {
@@ -709,7 +719,7 @@ PARENT_LESSONS.push(
     {
       "type": "concept",
       "title": "Keep the thinking; make the next step possible",
-      "body": "<p>A <strong>scaffold</strong> supports a part of the task the learner cannot yet manage alone. It might be a question, a diagram or a worked example of a different problem. As the idea becomes clearer, the learner takes on more of the task themselves.</p><p>This is Haileybury’s <strong>Don’t steal the struggle</strong> in practice. Keep the decision that develops understanding with the pupil, and give them the support needed to reach it. Agreed assistive tools stay in place: read-aloud, for example, can provide access to a question while the pupil does the reasoning.</p>",
+      "body": "<p>A <strong>scaffold</strong> helps a learner manage a step they are still learning to do. It could be a question, a diagram or a worked example of a different problem. As the idea becomes clearer, let the learner take on more of the task.</p><p>Haileybury’s <strong>Don’t steal the struggle</strong> is about keeping the thinking that develops understanding with the pupil. Give enough help to make that thinking possible. Keep agreed assistive support in place: read-aloud, for example, can give access to the question while your child reasons through the answer.</p>",
       "callout": "Ask: “What thinking should stay with the learner, and what would help them take the next step?”",
       "sources": [
         {
@@ -744,7 +754,7 @@ PARENT_LESSONS.push(
       "type": "concept",
       "title": "What if the hint still does not help?",
       "body": "<p>Return to the £60 bag. The learner says: “I still think £6 is the price because that is the number I calculated.” Change the representation so they can see what the number means.</p><p><strong>Parent:</strong> “On a sale label, ‘£6 off’ describes a saving. Draw the original £60 as a bar and mark the £6 being removed. What does the part left over represent?”<br><strong>Learner:</strong> “The amount I still pay.”<br><strong>Parent:</strong> “Now show how you would find that amount.”</p><p>If the difficulty remains, return to a class example or ask the teacher about this particular misunderstanding. If the learner is exhausted, agree when to come back to it.</p>",
-      "callout": "Choose the next step from the learner’s response. That might be a clearer example, a break or a specific question for the teacher."
+      "callout": "Follow your child’s response. Try a clearer example, agree a short break or prepare a specific question for the teacher."
     },
     {
       "type": "scenario",
@@ -897,8 +907,8 @@ PARENT_LESSONS.push(
   "slides": [
     {
       "type": "hook",
-      "title": "“It was only helping with the wording.”",
-      "body": "<p>A pupil has used AI to rewrite a paragraph. Whether that is allowed depends on the task: the wording itself may be part of what the teacher is assessing.</p><p>Read the task instructions before using the tool. This lesson shows how Haileybury’s permission levels work, what pupils need to acknowledge and how to ask a clear question when the boundary is uncertain.</p>",
+      "title": "Make the permission clear before starting",
+      "body": "<p>Your child asks whether AI can help improve a paragraph. The useful next question is what the task is designed to assess. Developing an argument, practising a language and editing a draft can call for different rules.</p><p>This lesson explains Haileybury’s three assessment levels and how they work alongside the teacher’s instructions. You’ll practise checking permission, explaining AI’s contribution and asking a specific question when guidance is unclear.</p>",
       "callout": "Allow around 25 minutes, including the classroom-decision comparison. Apply the instructions supplied in each case, then check the reasons for your choice."
     },
     {
@@ -910,7 +920,7 @@ PARENT_LESSONS.push(
     {
       "type": "concept",
       "title": "Haileybury’s three assessment levels",
-      "body": "<p><strong>Haileybury AI Parent Guide, November 2026:</strong> teachers choose one of three AI Scale levels for assessed work. Read the level and the task instructions together to establish exactly what is allowed.</p>",
+      "body": "<p><strong>Haileybury AI Parent Guide, November 2026:</strong> teachers choose one of three AI Scale levels for assessed work. Read the level alongside the task instructions so you know which help is allowed and which work the pupil must produce.</p>",
       "callout": "Submit AI-generated material only where expressly permitted. GCSE, A-level and IB qualification rules take precedence; ask the teacher to clarify any uncertainty and confirm the agreed access support.",
       "bullets": [
         {
@@ -953,8 +963,8 @@ PARENT_LESSONS.push(
       "type": "concept",
       "title": "Why would a teacher set this boundary?",
       "familyActivity": "family-classroom",
-      "body": "<p><strong>Verified curriculum context:</strong> in Removes lesson 119, pupils examine a fictional sports-club voice note requesting an urgent payment. The learning aim is to choose a safe way to verify the recording and the action requested. The pupil decides what evidence would justify acting and which independent contact route to use.</p><p><strong>Illustrative teacher instruction for our activity:</strong> “Use the supplied case and class sources to decide your own verification route. Do not ask generative AI to produce that response. Keep your agreed read-aloud support.” This permission card is invented to explore the teaching decision; it is not a claim about the actual lesson’s AI permission.</p><p>The boundary keeps the verification decision with the pupil. Afterwards, a teacher can change the message and ask the pupil to explain which source would establish its authority.</p>",
-      "callout": "Take five minutes to compare this aim with the next task. An approved tool still needs an appropriate purpose and task permission.",
+      "body": "<p>The Removes course gives pupils a fictional sports-club voice note requesting an urgent payment. They need to choose a trusted contact route and explain how it would verify the request.</p><p>Imagine a teacher sets this instruction for a practice version: “Use the case and class sources to choose your own checking route. Keep your agreed read-aloud support, and write the response without generative AI.” The instruction leaves the key decision with the pupil.</p><p>In the next activity, the teacher changes the learning aim and explicitly asks pupils to evaluate an AI-generated checklist. Compare the two tasks and consider why the permission changes.</p>",
+      "callout": "These are imagined task instructions for this parent activity. For your child’s work, use the instructions their teacher has set.",
       "sources": [
         {
           "label": "Removes lesson 119: verify a suspicious recording",
@@ -992,7 +1002,7 @@ PARENT_LESSONS.push(
     {
       "type": "concept",
       "title": "When work looks different, ask about the process",
-      "body": "<p>When a paragraph looks unusually polished, ask the pupil to explain the argument and how they developed it. Careful revision, permitted help and agreed support can all change the finished work. A change in style or an AI detector score does not establish who wrote it.</p><p>Use the pupil’s explanation and relevant drafts or records to understand the process. If a concern remains, follow the school’s procedure. Keep pupil work out of unapproved detectors so that investigating one concern does not create a further disclosure.</p>",
+      "body": "<p>If a paragraph looks different from your child’s usual work, ask them to talk you through the argument and how they developed it. Look at the draft, notes and sources together. Careful editing, permitted help and agreed support can all change the finished text.</p><p>Focus on that process rather than trying to identify authorship from style or a detector score. If a concern remains, speak to the school and follow its procedure. Keep pupil work out of unapproved detectors and handle the conversation privately.</p>",
       "callout": "Apply dignity and care by asking fairly, handling the concern privately and making the next step clear."
     },
     {
@@ -1111,8 +1121,8 @@ PARENT_LESSONS.push(
   "slides": [
     {
       "type": "hook",
-      "title": "“I’ve read it three times.” What can you do with it?",
-      "body": "<p>A set of AI-made notes looks excellent, and the learner recognises every point. The next question is what they can recall, explain and apply when a different example appears.</p><p>Work through a short learning cycle using an invented club-booking rule. Make a first decision, use a hint and try a fresh case. Then choose the next question that would reveal what still needs teaching.</p>",
+      "title": "Help revision turn into understanding",
+      "body": "<p>A set of AI-made notes can look excellent. The useful next step is to do something with them: remember an idea, explain it or apply it to a new example.</p><p>We’ll work through a short learning cycle using an invented club-booking rule. Try a decision, use the feedback and change the case. Then choose the next question that would help the learner make progress.</p>",
       "callout": "Allow around 25 minutes, including the eight-minute booking activity. Try each decision before opening the feedback."
     },
     {
@@ -1207,7 +1217,7 @@ PARENT_LESSONS.push(
     {
       "type": "concept",
       "title": "Match the check to what you want to learn",
-      "body": "<p>The booking questions kept the rule visible, so they checked how you applied it. Asking the learner to recall the rule later would check something different. Both are useful when they match the learning goal.</p><p>For application, the learner must identify the relevant conditions and connect them to the facts of a new case. An answer key would do much of that work for them. Keep the support that gives access to the question while leaving the decision and explanation with the learner.</p><p>For schoolwork, follow the task’s permission and agreed access arrangements. Use the learner’s explanation to decide whether to move on or revisit a particular condition.</p>",
+      "body": "<p>The booking questions kept the rule visible, so you practised applying it. Asking someone to recall the rule later would practise remembering. Choose the check that fits the learning you want to see.</p><p>For application, your child needs to identify the conditions and connect them to a new case. Keep the support that gives access to the question while leaving that decision and explanation with them. Listen to the reason they give: it will help you decide whether to move on or revisit one condition.</p><p>For schoolwork, follow the task’s permission and agreed access arrangements.</p>",
       "callout": "Ask: “Are we practising remembering the rule, or using it? What should be available for this attempt?”"
     },
     {

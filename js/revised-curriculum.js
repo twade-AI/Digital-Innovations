@@ -147,7 +147,7 @@ var REVISED_SLIDES = {
     {
       "type": "activity",
       "title": "Compare your first answers",
-      "instructions": "Work independently and keep your working. Price alone does not establish value.",
+      "instructions": "Compare the options with the problem you want to solve. Keep your working so you can explain what the cost buys and why it is worth choosing.",
       "steps": [
         "Find evidence of the problem before choosing a tool.",
         "A simpler approach deserves a fair comparison.",
@@ -827,7 +827,7 @@ var REVISED_SLIDES = {
       "instructions": "Work independently and keep your working. “Our app will save the planet.”",
       "steps": [
         "“We propose a two-week trial with a clear measure.”",
-        "Which claim is more defensible, and why?",
+        "Which claim is better supported by the evidence, and why?",
         "How could the second still be made more persuasive?"
       ],
       "reveal": ""
@@ -978,7 +978,7 @@ var REVISED_SLIDES = {
       "title": "What the panel is evaluating",
       "body": "A credible project has more than a polished final slide. Your portfolio and individual contribution support the pitch.",
       "bullets": [
-        "Problem and evidence Is the need specific and the climate link defensible?",
+        "Problem and evidence: is the need specific, and what supports the connection to climate?",
         "Test and revision What did the team learn and improve?",
         "Feasibility Are the costs, ownership and next step realistic?",
         "Leadership How did the team use evidence and share responsibility? Remember: Listen to the reasoning behind the decision, not just its label."
@@ -1189,9 +1189,9 @@ var REVISED_SLIDES = {
       "steps": [
         "List what the post establishes and what it does not.",
         "Describe two checks you would carry out before sharing.",
-        "Write a cautious response that distinguishes unverified from false."
+        "Explain which claim you could verify and which still needs checking. Keep an unanswered question separate from a claim shown to be false."
       ],
-      "reveal": "The appearance of the image does not establish the event. Seek an identifiable original source and independent reporting. With the evidence supplied, the claim remains unverified."
+      "reveal": "Find the original source and independent reporting of the event. The image gives you a starting point, while the available evidence leaves the claim unverified."
     },
     {
       "type": "activity",

@@ -507,7 +507,7 @@ var DI_EVIDENCE_TASKS = {
   "29": {
     "title": "The first experiment log",
     "format": "Studio challenge",
-    "brief": "Choose the riskiest technical or design assumption in your project. Define a small test, predict the result and record what happened or what a paper simulation cannot establish.",
+    "brief": "Choose the assumption that would most change your project if it were wrong. Plan a small test, predict the result and record what you learned. For a paper simulation, explain what you would test next in a working version.",
     "checks": [
       "Choose an experiment before a feature: show this in your work.",
       "Choose an experiment before a feature: explain a decision using this idea.",
@@ -1615,7 +1615,7 @@ var DI_EVIDENCE_TASKS = {
   "211": {
     "title": "The lunch-queue news desk",
     "format": "Data brief",
-    "brief": "Make a news graphic showing the 6-to-4-minute wait change alongside 120-to-100 lunches. Write a cautious headline and a 60-word recommendation.",
+    "brief": "Make a news graphic showing the 6-to-4-minute wait change alongside 120-to-100 lunches. Write a headline that matches the figures and a 60-word recommendation.",
     "checks": [
       "Represent both changes accurately",
       "Name the menu and volume confounds",

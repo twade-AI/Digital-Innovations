@@ -34,7 +34,7 @@ var SLIDES_U1U2 = {
     {
       "type": "concept",
       "title": "A good score has a boundary",
-      "body": "Generalisation means performing usefully on unseen examples from the relevant setting. It does not establish that a system has discovered causes or will work in every setting.",
+      "body": "Generalisation means using what was learned to perform well on fresh examples from the relevant setting. Test with those examples, and investigate separately whether the result carries across to another setting or explains a cause.",
       "bullets": [
         "Overfitting: fitting training-specific detail that does not generalise well.",
         "Underfitting: missing useful structure even in the training examples.",
