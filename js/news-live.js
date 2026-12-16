@@ -64,6 +64,16 @@ var AI_NEWS_LIVE = [
     "access": "May require a subscription"
   },
   {
+    "headline": "'Deepfake' among 100 new AI terms developed for BSL users",
+    "source": "BBC News",
+    "date": "Dec 2026",
+    "publishedAt": "2026-12-16T06:21:05.000Z",
+    "tag": "ethics",
+    "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo",
+    "sourceKind": "reporting",
+    "question": "Who could benefit or be harmed, and what would a meaningful safeguard look like?"
+  },
+  {
     "headline": "AI Security Risks Have Created a ‘Closing Window of Peril’",
     "source": "WIRED",
     "date": "Dec 2026",
@@ -83,16 +93,6 @@ var AI_NEWS_LIVE = [
     "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
     "sourceKind": "research",
     "question": "What can the system actually do, and what test would reveal its limits?"
-  },
-  {
-    "headline": "Watch: Trying out South Korea's free official AI chatbot",
-    "source": "BBC News",
-    "date": "Dec 2026",
-    "publishedAt": "2026-12-15T23:08:57.000Z",
-    "tag": "tools",
-    "url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo",
-    "sourceKind": "reporting",
-    "question": "Which claim could you test for yourself, and what would count as a failure?"
   },
   {
     "headline": "Gemini’s computer use is now free on Mac",
@@ -126,4 +126,4 @@ var AI_NEWS_LIVE = [
     "question": "Where are the human creative decisions—and how would you acknowledge the AI contribution?"
   }
 ];
-var AI_NEWS_STATUS = {"refreshedAt":"2026-12-16T02:17:59.612Z","publishers":10};
+var AI_NEWS_STATUS = {"refreshedAt":"2026-12-16T17:12:41.187Z","publishers":10};
